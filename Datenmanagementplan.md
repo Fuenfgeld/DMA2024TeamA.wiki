@@ -22,7 +22,11 @@ Datum der Erstellung/Änderung DMP, Version | 17-01-2024 Version 1.0 (Erstellung
 Es handelt sich um synthetische Patientendaten bzw. frei verfügbare Bevölkerungsdaten. Aus diesem Grunde wird keine Einverständniserklärung benötigt.Eine Sekundäranalyse der folgenden Variablen erfolgt auf existierenden Datenbeständen:Variablen! <br>
 Verarbeitungsschritte der Rohdaten und Datenanalyse: Transkription, Bereinigung, Anonymisierung, Die statistische Analyse erfolgt mit Python (Matplot.lib, pandas, numpy) und SQL in Google ColabBook <br>
 ### Maßnahmen zur Qualitätssicherung
-Die Qualität der Daten wird auf Plausibilität überprüft. Mittels entsprechenden SQL-Anfragen werden Datensätze herausgefiltert, bei denen das Todesdatum der Patienten vor dem ersten Auftreten des Coronavirus liegt.
+Die Qualität der Daten wird auf Plausibilität überprüft. Mittels entsprechenden SQL-Anfragen werden Datensätze im Data Warehouse bearbeitet.
+# Tabelle patients
+Patienten, bei denen das Todesdatum vor dem ersten Auftreten des Coronavirus liegt, werden aus der Analyse ausgeschlossen.
+# Tabelle encounters
+Encounter, die nach dem Todesdatum des Patienten stattfanden, werden aus der Analyse ausgeschlossen.
 ## Datenspeicherung und Datenzugriff
 
 ### Datenorganisation inklusive Versionierung

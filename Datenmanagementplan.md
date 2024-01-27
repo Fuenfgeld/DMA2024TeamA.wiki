@@ -23,9 +23,9 @@ Es handelt sich um synthetische Patientendaten bzw. frei verfügbare Bevölkerun
 Verarbeitungsschritte der Rohdaten und Datenanalyse: Transkription, Bereinigung, Anonymisierung, Die statistische Analyse erfolgt mit Python (Matplot.lib, pandas, numpy) und SQL in Google ColabBook <br>
 ### Maßnahmen zur Qualitätssicherung
 Die Qualität der Daten wird auf Plausibilität überprüft. Mittels entsprechenden SQL-Anfragen werden Datensätze im Data Warehouse bearbeitet.
-# Tabelle patients
+### Tabelle patients
 Patienten, bei denen das Todesdatum vor dem ersten Auftreten des Coronavirus liegt, werden aus der Analyse ausgeschlossen.
-# Tabelle encounters
+### Tabelle encounters
 Encounter, die nach dem Todesdatum des Patienten stattfanden, werden aus der Analyse ausgeschlossen.
 ## Datenspeicherung und Datenzugriff
 

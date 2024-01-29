@@ -44,3 +44,5 @@ Symptome (Conditions)
 Wellness/Ambulatory (Encounters)
 Laborwerte (Observations)
 Gegeben Medikamente (Medications)
+
+<img width="732" alt="Bildschirmfoto 2024-01-29 um 22 17 42" src="https://github.com/Fuenfgeld/DMA2024TeamA/assets/156526890/08b6126d-ae6e-49dd-8448-fc26847e7594">

@@ -136,11 +136,14 @@ Die Qualität der Daten wird auf Plausibilität überprüft. Mittels entsprechen
 ## Datenspeicherung und Datenzugriff
 
 ### Datenorganisation inklusive Versionierung
-Die Ordnerstruktur ist hierarchisch klar organisiert. 
-Dateien sind eindeutig identifizierbar und versioniert gemäß der Namenskonvention:
-<Projektname>_<Datensatzname>_ID_Version (**F**AI**R**)
+Die Ordnerstruktur ist hierarchisch klar organisiert.  
+Dateien sind eindeutig identifizierbar und versioniert gemäß der Namenskonvention:  
+<Projektname>_<Datensatzname>_ID_Version (**F**AI**R**) 
 
-Die Daten liegen im csv Format vor. Generierte Daten werden ebenfalls als csv oder SQL-Datenbank gespeichert.  Die Bearbeitung der Daten erfolgt nach Transformation in eine SQL Datenbank. (F**A**IR)
+Die Daten liegen im csv Format vor.  
+Generierte Daten werden ebenfalls als csv oder SQL-Datenbank gespeichert.  
+Die Bearbeitung der Daten erfolgt nach Transformation in eine SQL Datenbank.  
+![image (1)](https://github.com/Fuenfgeld/DMA2024TeamA/assets/156669315/9c816184-bad6-48bf-b2dd-b6eb0bc86fcb)
 
 Die Daten werden in Form einer Datenbank aufbewahrt und im GitHub Repository verfügbar gemacht.
 

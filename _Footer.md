@@ -1,6 +1,6 @@
-** Dictonaries**
 
-Filestruktur für das Projekt MAPCOV
+
+Filestruktur für das Projekt MAP-Cov
 
 [patients.csv](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/_Footer/_edit#patients)
 

@@ -2,7 +2,7 @@
 
 Filestruktur für das Projekt MAP-Cov
 
-[patients.csv] (https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients)
+[patients.csv](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/_Footer/_edit#patients)
 
 [encounters.csv](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/_Footer/_edit#encounters)
 

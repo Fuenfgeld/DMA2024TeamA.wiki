@@ -2,16 +2,16 @@
 
 Filestruktur für das Projekt MAPCOV
 
-https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients
+[patients.csv](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/_Footer/_edit#patients)
 
-https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#encounters
+[encounters.csv](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/_Footer/_edit#encounters)
 
-https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#careplans
+[careplans.csv](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/_Footer/_edit#careplans)
 
-https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#conditions
+[conditions.csv](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/_Footer/_edit#conditions)
 
-https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#observations
+[observations.csv](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/_Footer/_edit#observations)
 
 [devices.csv](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/_Footer/_edit#devices)
 
-https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#medications
+

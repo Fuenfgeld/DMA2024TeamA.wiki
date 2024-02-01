@@ -1,4 +1,4 @@
-
+** Dictonaries**
 
 Filestruktur für das Projekt MAP-Cov
 

@@ -1,6 +1,6 @@
 **# Dictonaries**
 
-Filestruktur für MAPCOV
+Filestruktur für das Projekt MAPCOV
 
 https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients
 
@@ -12,6 +12,6 @@ https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#conditi
 
 https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#observations
 
-https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#devices
+[devices.csv](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/_Footer/_edit#devices)
 
 https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#medications

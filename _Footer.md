@@ -1,4 +1,4 @@
-**# Dictonaries**
+** Dictonaries**
 
 Filestruktur für das Projekt MAPCOV
 

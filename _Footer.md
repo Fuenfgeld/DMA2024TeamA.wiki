@@ -10,3 +10,4 @@ Filestruktur des **Map-C**ov-Projektes
 
 [SEVITScore](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Data-Dictionary#sevitscore)
 
+### Datenmanagementplan 

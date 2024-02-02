@@ -1,4 +1,4 @@
-### ## # Data Dictionary
+### Data Dictionary
 
 Filestruktur des **Map-C**ov-Projektes
 

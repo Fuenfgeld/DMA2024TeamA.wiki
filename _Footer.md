@@ -1,1 +1,1 @@
-[Data Dictionary ](https://github.com/Fuenfgeld/DMA2024TeamA/issues/19)
+[Data Dictionary](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Data-Dictionary)

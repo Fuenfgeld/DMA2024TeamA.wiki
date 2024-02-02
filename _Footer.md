@@ -4,3 +4,6 @@ Filestruktur des **Map-C**ov-Projektes
 
 [Patient](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Data-Dictionary#patients)
 
+
+[County](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Data-Dictionary#county)
+

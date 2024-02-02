@@ -16,3 +16,5 @@ Filestruktur des **Map-C**ov-Projektes
 
 ### [ER-Modell](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/ER%E2%80%90Modell)
 
+### [Projektfortschritt](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Projektfortschritt)
+

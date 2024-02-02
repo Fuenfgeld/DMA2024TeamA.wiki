@@ -10,5 +10,5 @@ Filestruktur des **Map-C**ov-Projektes
 
 [Covid](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Data-Dictionary#covid)
 
-[SEVITscore](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Data-Dictionary#sevitscore)
+[SEVITScore](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Data-Dictionary#sevitscore)
 

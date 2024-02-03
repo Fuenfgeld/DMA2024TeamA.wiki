@@ -8,6 +8,8 @@ Organisation und Strukturierung der verwendeten Forschungsdaten über den gesamt
 
 ### [Datenstruktur](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenstruktur)
 
+Übersicht der Tabellen aus denen Daten verwendet wurden.
+
 ### [ER-Modell](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/ER%E2%80%90Modell)
 
 ### [Projektfortschritt](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Projektfortschritt)

@@ -16,3 +16,5 @@ Darstellung des Verknüpfung der einzelnen Datentabellen.
 
 ### [Projektfortschritt](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Projektfortschritt)
 
+Zeitliche Gliederung des Projektverlaufs.
+

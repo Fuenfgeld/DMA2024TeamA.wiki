@@ -1,5 +1,5 @@
 
-Projekt ID |  
+Projekt ID | 2024-01-14 - 2024-02-22 
 -- | --
 Projektname |  **MAP-C**ov Projekt
 Projektfrage | Wie hängt die Bevölkerungsdichte mit dem Covid-Verlauf zusammen? <br> Welcher Zusammenhang besteht zwischen Wohnort und Beatmung während der Covid-Erkrankung?

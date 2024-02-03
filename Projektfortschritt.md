@@ -27,6 +27,6 @@ gantt
     Auswertung                          :crit, active, after des3, 7d
    
     section Wichtig
-    Präsentation (6)                       :crit, active, 2024-02-16, 1d
+    Präsentation (6)                    :crit, active, 2024-02-22, 1d
    
     

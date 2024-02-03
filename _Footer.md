@@ -12,5 +12,7 @@ Organisation und Strukturierung der verwendeten Forschungsdaten über den gesamt
 
 ### [ER-Modell](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/ER%E2%80%90Modell)
 
+Darstellung des Verknüpfung der einzelnen Datentabellen.
+
 ### [Projektfortschritt](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Projektfortschritt)
 

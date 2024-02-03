@@ -1,7 +1,7 @@
 
 Projekt ID |  
 -- | --
-Projektname |  
+Projektname |  **MAP-C**ov Projekt
 Projekttitel |  
 Projektbeschreibung mit Datensatzbeschreibung | Im geplanten Projekt soll die Wahrscheinlichkeit an Covid-19 zu erkranken, retrospektiv auf Basis von synthetischen Daten untersucht werden. Ein besonderes Augenmerk soll dabei auf den Wohnort der Patienten gelegt werden. Zu diesem Zweck werden wir auf die Bevölkerungszahlen der Counties von Massachusetts zurückgreifen, welche unter https://worldpopulationreview.com/states/massachusetts/counties bereitgestellt wurden. Obwohl es sich um synthetische Daten handelt, werden wir die Daten so behandeln, wie auch mit sensitiven Patientendaten umgegangen wird. 
 Projektlaufzeit (Beginn/Ende) | Projekt: 2024-01-08 bis 2024-02-18 <br> Datenerhebung: bereits abgeschlossen

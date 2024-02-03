@@ -2,8 +2,9 @@
 
 Filestruktur des **Map-C**ov-Projektes
 
-
 ### [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenmanagementplan) 
+
+Organisation und Strukturierung der verwendeten Forschungsdaten über den gesamten Verlauf.
 
 ### [Datenstruktur](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenstruktur)
 

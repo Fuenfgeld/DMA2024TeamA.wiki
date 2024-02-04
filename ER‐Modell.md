@@ -17,7 +17,7 @@ Patient ||--o{ Procedures : erhaelt
 Procedures ||--|{ Encounters : contains
 Patient ||--o{ Medications : erhaelt
  Patient {
-        string ID PK
+        string ID
         date Birthdate
         date Deathdate
         string SSN
@@ -44,7 +44,7 @@ Patient ||--o{ Medications : erhaelt
         int healthcare_coverage
     }
  Conditions {
-        string Patient PK
+        string Patient 
         date Start
         date Stop
         string Encounter
@@ -52,7 +52,7 @@ Patient ||--o{ Medications : erhaelt
         string Desription
      }
  Medications {
-        string Patient PK
+        string Patient
         date Start
         date Stop
         string Payer

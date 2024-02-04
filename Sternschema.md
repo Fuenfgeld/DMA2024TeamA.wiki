@@ -1,0 +1,1 @@
+<a href="https://ibb.co/myh6nzQ"><img src="https://i.ibb.co/kDqQLcY/Kopie-Sternschema-MAPCOV-2.jpg" alt="Kopie-Sternschema-MAPCOV-2" border="0"></a>

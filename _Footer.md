@@ -1,6 +1,6 @@
 ### [Data Dictionary](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Data-Dictionary)
 
-Filestruktur des **Map-C**ov-Projektes
+Filestruktur des **Map-Cov**-Projektes
 
 ### [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenmanagementplan) 
 

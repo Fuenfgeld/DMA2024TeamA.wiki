@@ -133,4 +133,3 @@ Encounters {
 }
 ```
 
-![](https://ibb.co/myh6nzQ)

@@ -2,7 +2,7 @@
 
 **MAP-Cov Projekt**
 
-## Kurzbeschreibung des Projektes (Zweckbestimmung)
+## Kurzbeschreibung des Projektes
 
 * Systematische Beschreibung der geplanten Verarbeitungsvorgänge und der Zwecke der Verarbeitung ggf. einschließlich der von dem Verantwortlichen verfolgten berechtigten Interessen- z. B. Prüfung der Regelbeispiele des Art. 35 Abs. 3 DS-GVO: 
 
@@ -14,7 +14,10 @@
 
 **Welche Personenbezogene Daten werden erfasst?**
 
-(Beispiele: Name, Geburtsdatum, Adresse, E-Mail-Adresse, Rufnummer, Passwörter, Rechnungsdaten Gesundheitsdaten, ethnische Daten, Religionszugehörigkeit, Partei- und Gewerkschaftszugehörigkeit, Daten aus dem Sexualleben; Straffälligkeiten sowie Daten über Kinder; genetische und biometrische Daten, Standortdaten)
+Es wurden von den Patienten folgende Daten erfasst:
+
+Patienten ID, Geschlecht, Einkommen, Alter, Geburtsort, Race, Start und Stop Datum der Corona Infektion, die Länge der Corona Infektion, County
+die Bevölkerungszahl, die Dichte der Countys, seaside
 
 
 **Gibt es eine Anonymisierung/ Pseudonymisierung/ Verschlüsselung der Daten?**

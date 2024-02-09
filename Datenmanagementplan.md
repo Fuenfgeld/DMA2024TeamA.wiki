@@ -27,11 +27,6 @@ Verarbeitungsschritte der Rohdaten und Datenanalyse: Transkription, Bereinigung,
 Die Qualität der Daten wird auf Plausibilität überprüft. Mittels entsprechenden SQL-Anfragen werden Datensätze im Data Warehouse bearbeitet.
 Dabei werden beispielsweise Datensätze herausgefiltert, bei denen das Todesdatum der Patienten vor dem ersten Auftreten des Coronavirus liegt.
 
-**Tabelle patients**<br>
-Patienten, bei denen das Todesdatum vor dem ersten Auftreten des Coronavirus liegt, werden aus der Analyse ausgeschlossen.
-
-**Tabelle encounters**<br>
-Encounter, die nach dem Todesdatum des Patienten stattfanden, werden aus der Analyse ausgeschlossen.
 
 ## Datenspeicherung und Datenzugriff
 
@@ -53,10 +48,19 @@ Die Bearbeitung der Daten erfolgt nach Transformation in einer SQL Datenbank/ Da
 Die Daten werden in Form einer Datenbank aufbewahrt und im GitHub Repository verfügbar gemacht.
 
 **Verarbeitungsschritte der Rohdaten und Datenanalyse**<br>
-Transkription, 
-Bereinigung, 
-Anonymisierung
-Die statistische Analyse erfolgt mithilfe von Python und seinen Erweiterungsmodulen wie Matplot.lib, pandas, numpy und SQL-Anfragen im Google ColabBook
+Die synthetischen Daten werden aus [Synthea](https://github.com/synthetichealth/synthea) heruntergeladen und in einem shared Space gespeichert. Der Ordner ist nur für die Projektforscher einsehbar, da die Daten noch nicht anonymisiert sind. 
+Aus den Daten wird eine [SQL Datenbank](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/1_Load%20source%20date%20in%20SQL%20DB.ipynb) erstellt. 
+Die Verarbeitung der Daten wird in einem [Data Warehouse](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/2_Extract%20from%20source%20DB%20into%20DWH.ipynb) stattfinden um die Rohdaten nicht zu beschädigen und weiteren Usern Zugriff auf die Datenbank zu gewähren. 
+Auf Basis des Data Warehouse können [SQL-Abfragen](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/3_Basic%20SQL%20request%20with%20Panda%20in%20DWH.ipynb) gestellt werden. 
+Auf Basis des [Sternschemas](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema) kann das [Factsheet](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/4_create_factsheet.ipynb) erstellt werden. Das Factsheet beinhaltet zwar im gewissen Maße Redundanzen, die aber zugunsten der Rechengeschwindigkeit (Vermeidung von zu vielen Joins) in Kauf genommen wird. 
+
+
+Transkription: <br> 
+Bereinigung: <br> Die Daten werden im Hinblick auf Plausibilität bereinigt. Konkret bedeutet dies, dass Patienten, bei denen das Todesdatum vor dem ersten Auftreten des Coronavirus liegt, aus der Analyse ausgeschlossen werden (patients.deathdate). Ebenso werden Encounter, die nach dem Todesdatum des Patienten stattfanden, ebenfalls aus der Analyse ausgeschlossen (encounters).<br> 
+
+Anonymisierung: <br> Es handelt sich um synthetische Daten, die nicht anonymisiert werden müssen. Die Synthea Daten enthalten dennoch eine Patienten ID als Primärschlüssel. Um die Anonymisierung wie bei echten Daten sicherzustellen wird die Patiententabelle, welche den Primärschlüssel mit Namen und Adresse des Patienten verknüpft, getrennt von den anderen Daten aufbewahrt. <br>
+
+Auswertung: <br> Die statistische Analyse erfolgt mithilfe von Python und seinen Erweiterungsmodulen wie Matplot.lib, pandas, numpy und SQL-Anfragen im Google ColabBook
 
 Einzelne Bearbeitungsschritte werden über [GitHub](https://github.com/Fuenfgeld/DMA2024TeamA ) dokumentiert, kommentiert und gesichert. 
 

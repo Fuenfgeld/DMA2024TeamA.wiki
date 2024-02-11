@@ -1,1 +1,2 @@
-<a href="https://ibb.co/myh6nzQ"><img src="https://i.ibb.co/kDqQLcY/Kopie-Sternschema-MAPCOV-2.jpg" alt="Kopie-Sternschema-MAPCOV-2" border="0"></a>
+![Sternschema MAPCOV](https://github.com/Fuenfgeld/DMA2024TeamA/assets/156528651/9f2f1f6d-c57b-4a6b-aa26-9e68b510563f)
+

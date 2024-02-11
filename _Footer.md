@@ -18,3 +18,9 @@ Darstellung des Verknüpfung der einzelnen Datentabellen.
 
 Zeitliche Gliederung des Projektverlaufs.
 
+### [Sternschema](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema)
+
+
+
+
+

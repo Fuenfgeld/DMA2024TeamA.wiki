@@ -3,13 +3,15 @@ Welcome to the DMA2024TeamA wiki!
 ***
 ## **Map-C**ov
 
+### [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenmanagementplan) 
+
+Organisation und Strukturierung der verwendeten Forschungsdaten über den gesamten Verlauf.
+
 ### [Data Dictionary](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Data-Dictionary)
 
 Filestruktur des **Map-C**ov-Projektes
 
-### [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenmanagementplan) 
 
-Organisation und Strukturierung der verwendeten Forschungsdaten über den gesamten Verlauf.
 
 ### [Datenstruktur](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenstruktur)
 

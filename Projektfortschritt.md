@@ -4,7 +4,7 @@
 ---
 gantt
     dateFormat  YYYY-MM-DD
-    title       Projekt
+    title       Projekt **MAP**-Cov
    
     section Organisation
     Projektidee entwickeln              :done,    des0, 2024-01-08,2024-01-14

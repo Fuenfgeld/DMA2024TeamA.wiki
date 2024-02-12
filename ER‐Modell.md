@@ -3,19 +3,20 @@
 title: Covid-19
 ---
    erDiagram
-Patient ||--o{ Immunisations : erhaelt
-Immunisations ||--|{ Encounters : contains
-Patient ||--o{ Observations : erhaelt
-Observations ||--|{ Encounters : contains
-Patient ||--o{ Careplans : erhaelt
-Careplans ||--|{ Encounters : contains
-Patient ||--o{ Conditions : erhaelt
-Conditions ||--|{ Encounters : contains
-Patient ||--o{ Devices : erhaelt
-Devices ||--|{ Encounters : contains
-Patient ||--o{ Procedures : erhaelt
-Procedures ||--|{ Encounters : contains
-Patient ||--o{ Medications : erhaelt
+Patient ||--o{ Immunisations : mit
+Immunisations ||--|{ Encounters : mit
+Patient ||--o{ Observations : mit
+Observations ||--|{ Encounters : mit
+Patient ||--o{ Careplans : mit
+Careplans ||--|{ Encounters : mit
+Patient ||--o{ Conditions : mit
+Conditions ||--|{ Encounters : mit
+Patient ||--o{ Devices : mit
+Devices ||--|{ Encounters : mit
+Patient ||--o{ Procedures : mit
+Procedures ||--|{ Encounters : mit
+Patient ||--o{ Medications : mit
+Patient ||--o{ County : mit
  Patient {
         string ID
         date Birthdate
@@ -131,5 +132,10 @@ Encounters {
         string Reasoncode
         string Reasondescription
 }
+County  {
+        string county
+        int population
+        int density
+        bool seaside
+}
 ```
-

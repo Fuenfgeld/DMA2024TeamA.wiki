@@ -23,3 +23,7 @@ Filestruktur des **Map-C**ov-Projektes
 
 Darstellung des Verknüpfung der einzelnen Datentabellen.
 
+### [Sternschema](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema)
+
+Auswahl der verwendeten Daten für die Analysen
+

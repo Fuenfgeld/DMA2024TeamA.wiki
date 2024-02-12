@@ -7,11 +7,13 @@ Welcome to the DMA2024TeamA wiki!
 
 Organisation und Strukturierung der verwendeten Forschungsdaten über den gesamten Verlauf.
 
+### [Projektfortschritt](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Projektfortschritt)
+
+Zeitliche Gliederung des Projektverlaufs.
+
 ### [Data Dictionary](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Data-Dictionary)
 
 Filestruktur des **Map-C**ov-Projektes
-
-
 
 ### [Datenstruktur](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenstruktur)
 
@@ -21,6 +23,3 @@ Filestruktur des **Map-C**ov-Projektes
 
 Darstellung des Verknüpfung der einzelnen Datentabellen.
 
-### [Projektfortschritt](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Projektfortschritt)
-
-Zeitliche Gliederung des Projektverlaufs.

@@ -16,12 +16,13 @@ Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Date
 Datum der Erstellung/Änderung DMP, Version | 17-01-2024 Version 1.0 (Erstellung) <br> 24-01-2024 Version 1.1 (Integration in das Github Wiki)
 
 # Datenmanagement<br> 
- **Datenerhebung** <br>
+
+## Datenerhebung <br>
 Es handelt sich um bereits erhobene Daten aus Krankenhäusern und Arztpraxen in Massachusetts 
 
 **Beschreibung der Forschungsdaten**<br>
 Es handelt sich um synthetische Patientendaten bzw. frei verfügbare Bevölkerungsdaten. Aus diesem Grunde wird keine Einverständniserklärung benötigt.Eine Sekundäranalyse der folgenden Variablen erfolgt auf existierenden Datenbeständen:Variablen! <br>
-Verarbeitungsschritte der Rohdaten und Datenanalyse: Transkription, Bereinigung, Anonymisierung, Die statistische Analyse erfolgt mit Python (Matplot.lib, pandas, numpy) und SQL in Google ColabBook <br>
+Verarbeitungsschritte der Rohdaten und Datenanalyse: Transkription, Bereinigung, Anonymisierung. Die statistische Analyse erfolgt mit Python (Matplot.lib, pandas, numpy) und SQL in Google ColabBook <br>
 
 **Maßnahmen zur Qualitätssicherung**<br>
 Die Qualität der Daten wird auf Plausibilität überprüft. Mittels entsprechenden SQL-Anfragen werden Datensätze im Data Warehouse bearbeitet.
@@ -34,6 +35,7 @@ Dabei werden beispielsweise Datensätze herausgefiltert, bei denen das Todesdatu
 Dateien sind eindeutig identifizierbar und versioniert gemäß der Namenskonvention:  
 Skriptnummer_Beschreibung_ID_Version 
 Die Ordnerstruktur ist durch die vorangestellte Skriptnummer hierarchisch klar organisiert.
+
 Mit einer eindeutigen Benennung der Dateien werden die Auffindbarkeit der Daten und damit auch deren Nachnutzbarkeit verbessert (**F**AI**R**) 
 
 Die Daten liegen im csv Format vor (FA**I**R)
@@ -75,7 +77,7 @@ Da es sich um synthetische Daten handelt, unterliegen sie keinem Datenschutz. De
 
 
 ## Datendokumentation und Metadaten erstellen <br>
-Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und im GitHub Repository gespeichert. _LINK!_
+Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und im [GitHub Repository](https://github.com/Fuenfgeld/DMA2024TeamA/wiki) gespeichert. 
 Eine gute [Metadatenorganisation](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenstruktur) sorgt für eine bessere Nachnutzbarkeit der Daten, da diese besser in den Kontext eingeordnet werden können (FAI**R**).
 Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten: Auflistung aller generierten relevanten (Roh-) Datensätze
 
@@ -103,7 +105,6 @@ Zusammengestellte Bevölkerungsdaten aus [World Population Review](https://world
 Wie in den Regeln zur guten wissenschaftlichen Praxis der deutschen Forschungsgesellschaft vorgesehen, werden die Forschungsdaten und der Code für deren Auswertung mindestens 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über [GitHub Repository](https://github.com/Fuenfgeld/DMA2024TeamA). Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für 10 Jahre verschlüsselt auf einer externen Festplatte abgelegt
 Die zu erwartende Gesamtgröße beträgt maximal 20 GB.<br>
 Zusätzlich werden alle Daten intern in einem shared Space mit Identitätskontrolle abgelegt.
-
 
 
 ## Urheberrechte

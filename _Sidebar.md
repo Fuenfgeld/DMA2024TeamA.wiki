@@ -10,7 +10,7 @@
 
 * [Data Dictionary](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Data-Dictionary)
 
-* [Datenstruktur](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenstruktur)
+* [ETL-Prozess](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/ETL%E2%80%90Prozess)
 
     * [ER-Modell](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/ER%E2%80%90Modell)
 

@@ -1,10 +1,14 @@
-### [Data Dictionary](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Data-Dictionary)
-
-Filestruktur des **Map-C**ov-Projektes
-
 ### [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenmanagementplan) 
 
 Organisation und Strukturierung der verwendeten Forschungsdaten über den gesamten Verlauf.
+
+### [Projektfortschritt](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Projektfortschritt)
+
+Zeitliche Gliederung des Projektverlaufs.
+
+### [Data Dictionary](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Data-Dictionary)
+
+Filestruktur des **Map-C**ov-Projektes
 
 ### [Datenstruktur](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenstruktur)
 
@@ -14,11 +18,11 @@ Organisation und Strukturierung der verwendeten Forschungsdaten über den gesamt
 
 Darstellung des Verknüpfung der einzelnen Datentabellen.
 
-### [Projektfortschritt](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Projektfortschritt)
-
-Zeitliche Gliederung des Projektverlaufs.
-
 ### [Sternschema](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema)
+
+Auswahl der verwendeten Daten für die Analysen
+
+
 
 
 

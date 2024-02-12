@@ -1,6 +1,6 @@
 ### [Home](https://github.com/Fuenfgeld/DMA2024TeamA/wiki)
 
-### Grundlagen
+### Grundlagenplanung
 
 * [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenmanagementplan)
 

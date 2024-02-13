@@ -76,7 +76,7 @@ Da es sich um synthetische Daten handelt, unterliegen sie keinem Datenschutz. De
 
 
 ## Datendokumentation und Metadaten erstellen <br>
-Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und im [GitHub Repository](https://github.com/Fuenfgeld/DMA2024TeamA/wiki) gespeichert. 
+Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, der Transformationen sowie der Ergebnisse wird angefertigt und im [GitHub Repository](https://github.com/Fuenfgeld/DMA2024TeamA/wiki) gespeichert. 
 Eine gute [Metadatenorganisation](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenstruktur) sorgt für eine bessere Nachnutzbarkeit der Daten, da diese besser in den Kontext eingeordnet werden können (FAI**R**).
 Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten: Auflistung aller generierten relevanten (Roh-) Datensätze
 

@@ -42,6 +42,8 @@ Die Daten liegen im csv Format vor (FA**I**R)
 Da es sich bei csv um ein Datenformat handelt, für das keine proprietäre Software benötigt wird, ist die Interoperabilität gegeben. 
 Generierte Daten werden ebenfalls als csv oder als SQL-Datenbank gespeichert.<br>  
 
+**Zugriffssicherheit**<br>
+Als synthetische Daten unterliegen die Daten keinen strengen Datenschutzrichtlinien. Die Daten können einem breiteren Publikum zugänglich gemacht werden, wie es bereits unter [GitHub Synthea](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) der Fall ist. Damit entspricht der Datensatz den F**A**IR- Prinzipen Accessible. 
 
 ## Datenerhaltung (inkl. Speicherung und Backup) 
 Speicherung und Backup werden während der Projektlaufzeit durch alle Studienleiter sichergestellt. Das Backup erfolgt kontinuierlich auf dem bereitgestellten Server und extern einmal wöchentlich.
@@ -68,9 +70,6 @@ Einzelne Bearbeitungsschritte werden über [GitHub](https://github.com/Fuenfgeld
 
 ![image (1)](https://github.com/Fuenfgeld/DMA2024TeamA/assets/156669315/9c816184-bad6-48bf-b2dd-b6eb0bc86fcb)
 
-
-**Zugriffssicherheit**<br>
-Als synthetische Daten unterliegen die Daten keinen strengen Datenschutzrichtlinien. Die Daten können einem breiteren Publikum zugänglich gemacht werden, wie es bereits unter [GitHub Synthea](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) der Fall ist. Damit ist der Datensatz im Sinne der F**A**IR- Prinzipen Accessible. 
 
 **Technische und organisatorische Schutzmaßnahmen der Daten**<br>
 Da es sich um synthetische Daten handelt, unterliegen sie keinem Datenschutz. Dennoch können die geschriebenen Skripte auch auf echte Daten mit gleicher Struktur angewandt werden. Dann müssen technische und organisatorische Datenschutzmechanismen wie Verschlüsselung, Passwortschutz und Firewall greifen. Für die Beschreibung des Rechtemanagements ist eine Beratung durch die IT Abteilung ratsam. 

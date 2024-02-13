@@ -74,6 +74,11 @@ Einzelne Bearbeitungsschritte werden über [GitHub](https://github.com/Fuenfgeld
 **Technische und organisatorische Schutzmaßnahmen der Daten**<br>
 Da es sich um synthetische Daten handelt, unterliegen sie keinem Datenschutz. Dennoch können die geschriebenen Skripte auch auf echte Daten mit gleicher Struktur angewandt werden. Dann müssen technische und organisatorische Datenschutzmechanismen wie Verschlüsselung, Passwortschutz und Firewall greifen. Für die Beschreibung des Rechtemanagements ist eine Beratung durch die IT Abteilung ratsam. 
 
+**Langzeitarchivierung**<br>
+
+Wie in den Regeln zur guten wissenschaftlichen Praxis der deutschen Forschungsgesellschaft vorgesehen, werden die Forschungsdaten und der Code für deren Auswertung mindestens 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über [GitHub Repository](https://github.com/Fuenfgeld/DMA2024TeamA). Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für 10 Jahre verschlüsselt auf einer externen Festplatte abgelegt
+Die zu erwartende Gesamtgröße beträgt maximal 20 GB.<br>
+Zusätzlich werden alle Daten intern in einem shared Space mit Identitätskontrolle abgelegt.
 
 ## Datendokumentation und Metadaten erstellen <br>
 Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, der Transformationen sowie der Ergebnisse wird angefertigt und im [GitHub Repository](https://github.com/Fuenfgeld/DMA2024TeamA/wiki) gespeichert. 
@@ -98,12 +103,6 @@ Die relevanten Dateien werden in einem [Sternschema](https://github.com/Fuenfgel
 ## Publikation, Verfügbarmachung der Daten <br>
 Die synthetischen Daten sind bereits öffentlich verfügbar unter [GitHub Synthea](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients)
 Zusammengestellte Bevölkerungsdaten aus [World Population Review](https://worldpopulationreview.com/states/massachusetts/counties) werden im Repository zur Verfügung gestellt. Die erstellte Datenbank, auf welcher Analysen und Auswertungen durchgeführt wurden, wird ebenfalls im Repository abgelegt. Synthetische Daten sind künstlich und unterliegen deshalb keinen Datenschutzgesetzen. Die Verfügbarmachung und Bereitstellung der Daten erfolgt über das Repositorium von GitHub (**FA**I**R**)
-
-**Langzeitarchivierung**<br>
-
-Wie in den Regeln zur guten wissenschaftlichen Praxis der deutschen Forschungsgesellschaft vorgesehen, werden die Forschungsdaten und der Code für deren Auswertung mindestens 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über [GitHub Repository](https://github.com/Fuenfgeld/DMA2024TeamA). Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für 10 Jahre verschlüsselt auf einer externen Festplatte abgelegt
-Die zu erwartende Gesamtgröße beträgt maximal 20 GB.<br>
-Zusätzlich werden alle Daten intern in einem shared Space mit Identitätskontrolle abgelegt.
 
 
 ## Urheberrechte

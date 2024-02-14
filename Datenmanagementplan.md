@@ -92,9 +92,16 @@ Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente 
 Die relevanten Dateien werden in einem [Sternschema](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema) übersichtlich dargestellt.
 
 **Auflistung aller relevanten Methoden und Programme**<br>
-- Google ColabBook 
-- Python mit seinen Erweiterungsmodulen
-- SQL als Anfragesprache
+* Google ColabBook 
+* Python mit seinen Erweiterungsmodulen (inkl. verwendeten Versionen)
+> Python 3.10.12  
+> Pandas:  1.5.3  
+> Numpy:  1.25.2  
+> sqlite3:  2.6.0  
+> seaborn:  0.13.1  
+> matplotlib:  3.7.1  
+> Folium:  0.14.0  
+* SQL als Anfragesprache  
 
 **Auflistung der Ergebnisdateien**<br>
 - SQL Datenbank 

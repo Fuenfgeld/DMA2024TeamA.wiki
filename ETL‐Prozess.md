@@ -5,39 +5,43 @@ Aus den Rohdaten wurden relevante Daten herausgezogen und auf Redundanzen überp
 
 Wir haben uns für dieses Modell entschieden, da es sehr flexibel ist und somit leicht erweiterbar ist. Weitere Dimensionstabellen können als weitere Strahlen eingefügt werden. Des weiteren ist es leicht zu versehen und anzuwenden, daher ist es für unsere eher einfachen Abfragen sehr hilfreich. 
 
-![Sternschema MAPCOV](https://github.com/Fuenfgeld/DMA2024TeamA/assets/156528651/2a7fe196-5c9f-4e77-9589-9d05e17b435e)
+![Sternschema MAPCOV](https://github.com/Fuenfgeld/DMA2024TeamA/assets/156528651/9f2f1f6d-c57b-4a6b-aa26-9e68b510563f)
 
-Die Ursprungstabelle der Dimensionstabellen entsprechen bis auf SEVIC Score den Namen der Tabellen.
-Die Daten aus der Sevid Score-Tabelle kommen ursprünglich aus folgenden Tabellen:
-* ventilation 
+PATIENTS_ID | Herkunft
+-- | --
+Id | patients_INFO_Id
+BIRTHDATE | patients_INFO_BIRTHDATE
+DEATHDATE | patients_INFO_DEATHDATE
+GENDER | patients_INFO_GENDER
+COUNTY | patients_INFO_COUNTY
+LAT | patients_INFO_LAT
+LON | patients_INFO_LON
 
-    -> Ursprungstabelle = devices
 
-    -> Ursprungsspalte = description
 
-* medication
 
-    -> Ursprungstabelle = 
+COUNTY_ID | Herkunft
+-- | --
+DENSITY_per_sqm | county_info_DENSITY_per_sqm
+SEASIDE | county_info_SEASIDE
 
-    -> Ursprungsspalte = 
 
-* inpationt
 
-    -> Ursprungstabelle = 
 
-    -> Ursprungsspalte = 
+CONDITIONS_ID | Herkunft
+-- | --
+stdt_covid | conditions_INFO_START (Filter: 'COVID19')
+endt_covid | conditions_INFO_STOP (Filter: 'COVID19')
+AGE_Covid | Neu: Berechnet aus BIRTHDATE und stdt_covid
 
-* disorder
 
-    -> Ursprungstabelle = 
-
-    -> Ursprungsspalte = 
-
-* death
-
-    -> Ursprungstabelle = patients
-
-    -> Ursprungsspalte = deathdate
+SEVID_ID | Herkunft | Filter
+-- | -- | --
+Ventilation | procedures_INFO_DESCRIPTION | Filter nach 'Mechanical ventilator (physical object)'; Gruppiert nach 'Patient'
+Medications | medications_info_REASONDESCRIPTION | Filter nach 'COVID-19'; Gruppiert nach 'Patient'
+inpatient | encounters_info_ENCOUNTERCLASS | Filter nach 'inpatient'; Gruppiert nach 'Patient'
+Disorder | conditions_INFO_DESCRIPTION | Filter nach 'Disorder'; Gruppiert nach 'Patient'
+Death | Neu: Grundlage DEATHDATE |
 
 
 # 2. Transformation

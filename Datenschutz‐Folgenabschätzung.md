@@ -12,12 +12,7 @@ Im geplanten Projekt soll die Wahrscheinlichkeit an Covid-19 zu erkranken, retro
 
 ## Personenbezogene Daten
 
-**Welche Personenbezogene Daten werden erfasst?**
-
-Es wurden von den Patienten folgende Daten erfasst:
-
-Patienten ID, Geschlecht, Einkommen, Alter, Geburtsort, Race, Start und Stop Datum der Corona Infektion, die Länge der Corona Infektion, County
-die Bevölkerungszahl, die Dichte der Countys, seaside
+Es wurden Personenbezogene Daten wie: Name, Geburtstag, Geburtstag, Todestag, Ausweisnummer, Geburtsort, vollständige Adresse, ausstehende und bezahlte Kosten, Behandlungspläne, Symptome, Impfstatus, Arzneimitteleinnahme und Labor sowie einige Vitalwerte. 
 
 
 **Gibt es eine Anonymisierung/ Pseudonymisierung/ Verschlüsselung der Daten?**

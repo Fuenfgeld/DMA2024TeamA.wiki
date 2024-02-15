@@ -5,7 +5,8 @@ Aus den Rohdaten wurden relevante Daten herausgezogen und auf Redundanzen überp
 
 Wir haben uns für dieses Modell entschieden, da es sehr flexibel ist und somit leicht erweiterbar ist. Weitere Dimensionstabellen können als weitere Strahlen eingefügt werden. Des weiteren ist es leicht zu versehen und anzuwenden, daher ist es für unsere eher einfachen Abfragen sehr hilfreich. 
 
-![Sternschema MAPCOV](https://github.com/Fuenfgeld/DMA2024TeamA/assets/156528651/9f2f1f6d-c57b-4a6b-aa26-9e68b510563f)
+![Sternschema MAPCOV](https://github.com/Fuenfgeld/DMA2024TeamA/assets/156528651/d68dc5df-097f-430f-88c3-466c5db4b3a5)
+
 
 PATIENTS_ID | Herkunft
 -- | --
@@ -46,4 +47,6 @@ Death | Neu: Grundlage DEATHDATE |
 
 # 2. Transformation
 
+
 # 3. Loading
+

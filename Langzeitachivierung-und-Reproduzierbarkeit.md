@@ -34,7 +34,9 @@ SQL Datenbank
 Versionen der Packages
 
 !python --version
-print('Pandas: ', pd.__version__,'\n',
+> print
+      
+     ('Pandas: ', pd.__version__,'\n',
       'Numpy: ', np.__version__,'\n',
       'sqlite3: ', sqlite3.version,'\n',
       'seaborn: ', sns.__version__,'\n',

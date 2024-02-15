@@ -1,4 +1,7 @@
-![Sternschema MAPCOV](https://github.com/Fuenfgeld/DMA2024TeamA/assets/156528651/9f2f1f6d-c57b-4a6b-aa26-9e68b510563f)
+![Sternschema MAPCOV](https://github.com/Fuenfgeld/DMA2024TeamA/assets/156528651/d68dc5df-097f-430f-88c3-466c5db4b3a5)
+
+
+
 
 PATIENTS_ID | Herkunft
 -- | --
@@ -28,11 +31,10 @@ endt_covid | conditions_INFO_STOP (Filter: 'COVID19')
 AGE_Covid | Neu: Berechnet aus BIRTHDATE und stdt_covid
 
 
-SEVID_ID | Herkunft
--- | --
-Ventilation | procedures_INFO_DESCRIPTION (Filter nach 'Mechanical ventilator (physical object)'; Gruppiert nach 'Patient')
-Medications | medications_info_REASONDESCRIPTION (Filter nach 'COVID-19'; Gruppiert nach 'Patient')
-inpatient | encounters_info_ENCOUNTERCLASS (Filter nach 'inpatient'; Gruppiert nach 'Patient')
-Disorder | conditions_INFO_DESCRIPTION (Filter nach 'Disorder'; Gruppiert nach 'Patient')
-Death | Neu: Grundlage DEATHDATE.
-
+SEVID_ID | Herkunft | Filter
+-- | -- | --
+Ventilation | procedures_INFO_DESCRIPTION | Filter nach 'Mechanical ventilator (physical object)'; Gruppiert nach 'Patient'
+Medications | medications_info_REASONDESCRIPTION | Filter nach 'COVID-19'; Gruppiert nach 'Patient'
+inpatient | encounters_info_ENCOUNTERCLASS | Filter nach 'inpatient'; Gruppiert nach 'Patient'
+Disorder | conditions_INFO_DESCRIPTION | Filter nach 'Disorder'; Gruppiert nach 'Patient'
+Death | Neu: Grundlage DEATHDATE |

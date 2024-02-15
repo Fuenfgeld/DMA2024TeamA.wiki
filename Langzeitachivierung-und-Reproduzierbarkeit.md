@@ -1,0 +1,30 @@
+Die Langzeitarchivierung erfolgt über [GitHub Repository](https://github.com/Fuenfgeld/DMA2024TeamA).
+
+Wie in den Regeln zur guten wissenschaftlichen Praxis der deutschen Forschungsgesellschaft vorgesehen, werden die Forschungsdaten und der Code für deren Auswertung mindestens 10 Jahre archiviert. 
+
+Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für 10 Jahre verschlüsselt auf einer externen Festplatte abgelegt Die zu erwartende Gesamtgröße beträgt maximal 20 GB.
+Zusätzlich werden alle Daten intern in einem shared Space mit Identitätskontrolle abgelegt.
+
+Auflistung aller relevanten Methoden und Programme
+
+Google ColabBook
+> Python mit seinen Erweiterungsmodulen (inkl. verwendeten Versionen)
+
+> Python 3.10.12
+
+> Pandas: 1.5.3
+
+> Numpy: 1.25.2
+
+> sqlite3: 2.6.0
+
+> seaborn: 0.13.1
+
+> matplotlib: 3.7.1
+
+> Folium: 0.14.0
+
+SQL als Anfragesprache
+Auflistung der Ergebnisdateien
+
+SQL Datenbank

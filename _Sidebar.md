@@ -6,6 +6,8 @@
 
 * [Projektfortschritt](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Projektfortschritt)
 
+* [Datenschutz‐Folgenabschätzung](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenschutz%E2%80%90Folgenabsch%C3%A4tzung)
+
 ### Metadaten
 
 * [Data Dictionary](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Data-Dictionary)

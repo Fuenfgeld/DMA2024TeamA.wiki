@@ -28,3 +28,6 @@ SQL als Anfragesprache
 Auflistung der Ergebnisdateien
 
 SQL Datenbank
+
+### Reproduzierbarkeit der Daten
+

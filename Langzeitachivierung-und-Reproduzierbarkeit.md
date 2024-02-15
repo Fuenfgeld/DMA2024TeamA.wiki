@@ -33,24 +33,27 @@ SQL Datenbank
 
 Versionen der Packages
 
-!python --version
-> print
-      
-     ('Pandas: ', pd.__version__,'\n',
-      'Numpy: ', np.__version__,'\n',
-      'sqlite3: ', sqlite3.version,'\n',
-      'seaborn: ', sns.__version__,'\n',
-      'matplotlib: ', matplotlib.__version__,'\n',
-      'Folium: ', folium.__version__)
+> !python --version
+>    
+     print ('Pandas: ', pd.__version__,'\n',
+            'Numpy: ', np.__version__,'\n',
+            'sqlite3: ', sqlite3.version,'\n',
+            'seaborn: ', sns.__version__,'\n',
+            'matplotlib: ', matplotlib.__version__,'\n',
+            'Folium: ', folium.__version__)
      
 Hashwert des factsheets
 
-from pandas.util import hash_pandas_object
-df_fs_hashes = hash_pandas_object(df_fs)
-df_fs_hashes
+  > 
+    from pandas.util > import hash_pandas_object
+
+    df_fs_hashes = hash_pandas_object(df_fs)
+
+    df_fs_hashes
      
 Summe sollte lauten: 1167844697639228167
 
-
-df_fs_hashes.sum()
+> 
+   
+    df_fs_hashes.sum()
 

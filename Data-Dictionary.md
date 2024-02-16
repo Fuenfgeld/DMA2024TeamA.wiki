@@ -27,7 +27,7 @@
   | Stop | Date (YYYY-MM-DD) | false | The date the Covid infection was over.
   | duration | days | true | The duration the patient was infected.
 
-### SEVITScore
+### SEVIDScore
 | | Column Name | Data Type | Required? | Description |
 |-|-------------|-----------|-----------|-------------|
  🔑 | Beatmung | bool | true | The information if the usage of a ventilator was needed.|

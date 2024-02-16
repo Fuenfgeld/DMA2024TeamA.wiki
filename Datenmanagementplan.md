@@ -21,23 +21,20 @@ Datum der Erstellung/Änderung DMP, Version | 17-01-2024 Version 1.0 (Erstellung
 Zu den Verantwortlichkeiten der Datenmanager zählt die Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten.  
 
 ## Datenerhebung <br>
-Die Daten wurden mittels des Systems Synthea erstellt. Dieses System erstellt synthetische Daten für einen definierten Zeitraum und zu einem gegebenen Hintergrund. Für unsere Forschungsfrage wurden die Daten für Krankenhäuser und Arztpraxen in dem US-County Massachusetts und in Bezug auf die Covid-19 Pandemie erstellt.  
+Für unsere Forschungsfrage wurden die Daten für Krankenhäuser und Arztpraxen in dem US-County Massachusetts erhoben. Es wurden die medizinischen Daten der Patienten während der Covid-19 Pandemie 2020 abgefragt. Vor der Erhebung der Daten hat jeder Patient schriftlich sein Einveständnis zur Erfassung, Verarbeitung und Speicherung der Daten gegeben.  
 Zusätzlich wurden frei verfügbare Bevölkerungsdaten verwendet.  
 
 **Beschreibung der Forschungsdaten**<br>
-Es handelt sich um synthetische Patientendaten bzw. frei verfügbare Bevölkerungsdaten. Aus diesem Grunde wird keine Einverständniserklärung benötigt.<br>
-Verarbeitungsschritte der Rohdaten und Datenanalyse: Transkription, Bereinigung, Anonymisierung. Die statistische Analyse erfolgt mit Python (Matplot.lib, pandas, numpy) und SQL in Google ColabBook <br>
+Es handelt sich um Patientendaten bzw. frei verfügbare Bevölkerungsdaten. Damit die Daten keiner natürlichen Person zuzuordnen sind, werden keine Klarnamen erfasst sondern lediglich eine generierte Patienten-Id. Dadurch wird der US-Datenschutz und der Schutz der Perönlichkeitsrechte gewährleistet.<br>
+Zur Beantwortung der Forschungsfrage wurden zunächst die Stammdaten der Patienten erfasst. Für diese Patienten wurden unter anderem die Besuche in medizinischen Einrichtungen, die dortigen Behandlungen und Diagnosen und relevante Laborwerte erfasst. Die erfassten Daten wurden, sofern möglich, nach gängigen Codierungssysteme vereinheitlicht. In den vorliegenden Datensätzen vor allem SNOMED, SNOMED-CT und LOINC. Eine ausführliche Beschreibung der erhobenen Daten findet sich im Bereich [Data Dictonary](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Data-Dictionary).  
 
 **Maßnahmen zur Qualitätssicherung**<br>
-Die Qualität der Daten wird auf Plausibilität überprüft. Mittels entsprechenden SQL-Anfragen werden Datensätze im Data Warehouse bearbeitet.
-Dabei werden beispielsweise Datensätze herausgefiltert, bei denen das Todesdatum der Patienten vor dem ersten Auftreten des Coronavirus liegt.
+Die Qualität der Daten wird auf Plausibilität überprüft. Während der Verarbeitung werden die Daten auf die relevanten Datensätze begrenzt und diese bereinigt. Dabei werden beispielsweise Datensätze herausgefiltert, bei denen das Todesdatum der Patienten vor dem ersten Auftreten des Coronavirus liegt. Eine ausführliche Beschreibung der Prozesse findet sich im Bereich 'Transformation' des [ETL-Prozess](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/ETL%E2%80%90Prozess)
 
 
 ## Datenspeicherung und Datenzugriff
 
 **Datenorganisation inklusive Versionierung**<br>
-Dateien sind eindeutig identifizierbar und versioniert gemäß der Namenskonvention:  
-Skriptnummer_Beschreibung_ID_Version 
 Die Ordnerstruktur ist durch die vorangestellte Skriptnummer hierarchisch klar organisiert.
 
 Mit einer eindeutigen Benennung der Dateien werden die Auffindbarkeit der Daten und damit auch deren Nachnutzbarkeit verbessert (**F**AI**R**) 
@@ -49,8 +46,10 @@ Generierte Daten werden ebenfalls als csv oder als SQL-Datenbank gespeichert.<br
 **Zugriffssicherheit**<br>
 Als synthetische Daten unterliegen die Daten keinen strengen Datenschutzrichtlinien. Die Daten können einem breiteren Publikum zugänglich gemacht werden, wie es bereits unter [GitHub Synthea](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) der Fall ist. Damit entspricht der Datensatz den F**A**IR- Prinzipen Accessible. 
 
-## Datenerhaltung (inkl. Speicherung und Backup) 
+## Datenverarbeitung (inkl. Speicherung und Backup) 
 Speicherung und Backup werden während der Projektlaufzeit durch alle Studienleiter sichergestellt. Das Backup erfolgt kontinuierlich auf dem bereitgestellten Server und extern einmal wöchentlich.
+
+Verarbeitungsschritte der Rohdaten und Datenanalyse: Transkription, Bereinigung, Anonymisierung. Die statistische Analyse erfolgt mit Python (Matplot.lib, pandas, numpy) und SQL in Google ColabBook <br>
  
 Die Bearbeitung der Daten erfolgt nach Transformation in einer SQL Datenbank/ Data Warehouse um die Rohdaten nicht zu verändern. 
 Die Daten werden in Form einer Datenbank aufbewahrt und im GitHub Repository verfügbar gemacht.

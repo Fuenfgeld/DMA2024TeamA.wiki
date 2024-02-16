@@ -19,6 +19,7 @@ Datum der Erstellung/Änderung DMP, Version | 17-01-2024 Version 1.0 (Erstellung
 
 # Datenmanagement<br> 
 Zu den Verantwortlichkeiten der Datenmanager zählt die Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten.  
+Das Projekt ist so aufgebaut, damit es den FAIR-Kriterien entspricht. Das Akronym FAIR steht für Findable (Auffindbar), Accessible (Zugänglich), Interoperable (Interoperabel) und Reusable (Wiederverwendbar). Weitere Informationen dazu finden sich bei der [GO FAIR-Initiative](https://www.go-fair.org/)
 
 ## Datenerhebung <br>
 Für unsere Forschungsfrage wurden die Daten für Krankenhäuser und Arztpraxen in dem US-County Massachusetts erhoben. Es wurden die medizinischen Daten der Patienten während der Covid-19 Pandemie 2020 abgefragt. Vor der Erhebung der Daten hat jeder Patient schriftlich sein Einveständnis zur Erfassung, Verarbeitung und Speicherung der Daten gegeben.  
@@ -35,20 +36,16 @@ Die Qualität der Daten wird auf Plausibilität überprüft. Während der Verarb
 ## Datenspeicherung und Datenzugriff
 
 **Datenorganisation inklusive Versionierung**<br>
-Die Ordnerstruktur ist durch die vorangestellte Skriptnummer hierarchisch klar organisiert.
+Die Quelldaten liegen gesammelt in einem Ordner vor und werden gemeinsam veröffentlicht. Jede Datei ist nach den Angaben im [Data Dictonary](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Data-Dictionary) benannt. Mit einer eindeutigen Benennung der Dateien werden die Auffindbarkeit der Daten und damit auch deren Nachnutzbarkeit verbessert (**F**AI**R**).
 
-Mit einer eindeutigen Benennung der Dateien werden die Auffindbarkeit der Daten und damit auch deren Nachnutzbarkeit verbessert (**F**AI**R**) 
-
-Die Daten liegen im csv Format vor (FA**I**R)
-Da es sich bei csv um ein Datenformat handelt, für das keine proprietäre Software benötigt wird, ist die Interoperabilität gegeben. 
-Generierte Daten werden ebenfalls als csv oder als SQL-Datenbank gespeichert.<br>  
+Die Daten liegen im csv Format vor. Generierte Daten werden ebenfalls als csv oder als SQL-Datenbank gespeichert. Die [Skripte](https://github.com/Fuenfgeld/DMA2024TeamA/tree/main/Skripte) des ETL-Prozess werden mit der frei verfügbaren Sprache Python und den zugehörigen Packeten durchgeführt. Der Code aller Verarbeitungschritte ist in GitHub öffentlich zu finden.  
+Da für keine der Datenformate und Skripte eine proprietäre Software benötigt wird, ist die Interoperabilität gegeben (FA**I**R). 
 
 **Zugriffssicherheit**<br>
-Als synthetische Daten unterliegen die Daten keinen strengen Datenschutzrichtlinien. Die Daten können einem breiteren Publikum zugänglich gemacht werden, wie es bereits unter [GitHub Synthea](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) der Fall ist. Damit entspricht der Datensatz den F**A**IR- Prinzipen Accessible. 
+Als medizinische und damit persönlich sensiblen Daten, unterliegen die Daten strengen Datenschutzrichtlinien. Nur durch sorgfältige Anonymisierung der Patienten können die Daten und Ergebnisse einem breiteren Publikum zugänglich gemacht werden. Für diese Zwecke wurde ebenfalls eine [Datenschutz-Folgeabschätzung](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenschutz%E2%80%90Folgenabsch%C3%A4tzung) erstellt.  
+Damit entspricht der Datensatz den F**A**IR- Prinzipen in Bezug auf die Zugänglichkeit.  
 
-## Datenverarbeitung (inkl. Speicherung und Backup) 
-Speicherung und Backup werden während der Projektlaufzeit durch alle Studienleiter sichergestellt. Das Backup erfolgt kontinuierlich auf dem bereitgestellten Server und extern einmal wöchentlich.
-
+## Datenverarbeitung (inkl. Speicherung und Backup)  
 Verarbeitungsschritte der Rohdaten und Datenanalyse: Transkription, Bereinigung, Anonymisierung. Die statistische Analyse erfolgt mit Python (Matplot.lib, pandas, numpy) und SQL in Google ColabBook <br>
  
 Die Bearbeitung der Daten erfolgt nach Transformation in einer SQL Datenbank/ Data Warehouse um die Rohdaten nicht zu verändern. 
@@ -56,10 +53,10 @@ Die Daten werden in Form einer Datenbank aufbewahrt und im GitHub Repository ver
 
 **Verarbeitungsschritte der Rohdaten und Datenanalyse**<br>
 Die synthetischen Daten werden aus [Synthea](https://github.com/synthetichealth/synthea) heruntergeladen und in einem shared Space gespeichert. Der Ordner ist nur für die Projektforscher einsehbar, da die Daten noch nicht anonymisiert sind. 
-Aus den Daten wird eine [SQL Datenbank](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/1_Load%20source%20date%20in%20SQL%20DB.ipynb) erstellt. 
-Die Verarbeitung der Daten wird in einem [Data Warehouse](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/2_Extract%20from%20source%20DB%20into%20DWH.ipynb) stattfinden um die Rohdaten nicht zu beschädigen und weiteren Usern Zugriff auf die Datenbank zu gewähren. 
-Auf Basis des Data Warehouse können [SQL-Abfragen](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/3_Basic%20SQL%20request%20with%20Panda%20in%20DWH.ipynb) gestellt werden. 
-Auf Basis des [Sternschemas](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema) kann das [Factsheet](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/4_create_factsheet.ipynb) erstellt werden. Das Factsheet beinhaltet zwar im gewissen Maße Redundanzen, die aber zugunsten der Rechengeschwindigkeit (Vermeidung von zu vielen Joins) in Kauf genommen wird. 
+Aus den Daten wird eine [SQL Datenbank](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/Skripte/1_Load%20source%20date%20in%20SQL%20DB.ipynb) erstellt. 
+Die Verarbeitung der Daten wird in einem [Data Warehouse](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/Skripte/2_Extract%20from%20source%20DB%20into%20DWH.ipynb) stattfinden um die Rohdaten nicht zu beschädigen und weiteren Usern Zugriff auf die Datenbank zu gewähren. 
+Auf Basis des Data Warehouse können [SQL-Abfragen](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/Skripte/3_Basic%20SQL%20request%20with%20Panda%20in%20DWH.ipynb) gestellt werden. 
+Auf Basis des [Sternschemas](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema) kann das [Factsheet](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/Skripte/4_create_factsheet.ipynb) erstellt werden. Das Factsheet beinhaltet zwar im gewissen Maße Redundanzen, die aber zugunsten der Rechengeschwindigkeit (Vermeidung von zu vielen Joins) in Kauf genommen wird. 
 
 
 Transkription: <br> 
@@ -71,8 +68,9 @@ Auswertung: <br> Die statistische Analyse erfolgt mithilfe von Python und seinen
 
 Einzelne Bearbeitungsschritte werden über [GitHub](https://github.com/Fuenfgeld/DMA2024TeamA ) dokumentiert, kommentiert und gesichert. 
 
-![image (1)](https://github.com/Fuenfgeld/DMA2024TeamA/assets/156669315/9c816184-bad6-48bf-b2dd-b6eb0bc86fcb)
+![image (1)](https://github.com/Fuenfgeld/DMA2024TeamA/assets/156669315/9c816184-bad6-48bf-b2dd-b6eb0bc86fcb)  
 
+Speicherung und Backup werden während der Projektlaufzeit durch alle Studienleiter sichergestellt. Das Backup erfolgt kontinuierlich auf dem bereitgestellten Server und extern einmal wöchentlich.
 
 **Technische und organisatorische Schutzmaßnahmen der Daten**<br>
 Da es sich um synthetische Daten handelt, unterliegen sie keinem Datenschutz. Dennoch können die geschriebenen Skripte auch auf echte Daten mit gleicher Struktur angewandt werden. Dann müssen technische und organisatorische Datenschutzmechanismen wie Verschlüsselung, Passwortschutz und Firewall greifen. Für die Beschreibung des Rechtemanagements ist eine Beratung durch die IT Abteilung ratsam. 

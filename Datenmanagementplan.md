@@ -21,10 +21,11 @@ Datum der Erstellung/Änderung DMP, Version | 17-01-2024 Version 1.0 (Erstellung
 Zu den Verantwortlichkeiten der Datenmanager zählt die Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten.  
 
 ## Datenerhebung <br>
-Es handelt sich um bereits erhobene Daten aus Krankenhäusern und Arztpraxen in Massachusetts 
+Die Daten wurden mittels des Systems Synthea erstellt. Dieses System erstellt synthetische Daten für einen definierten Zeitraum und zu einem gegebenen Hintergrund. Für unsere Forschungsfrage wurden die Daten für Krankenhäuser und Arztpraxen in dem US-County Massachusetts und in Bezug auf die Covid-19 Pandemie erstellt.  
+Zusätzlich wurden frei verfügbare Bevölkerungsdaten verwendet.  
 
 **Beschreibung der Forschungsdaten**<br>
-Es handelt sich um synthetische Patientendaten bzw. frei verfügbare Bevölkerungsdaten. Aus diesem Grunde wird keine Einverständniserklärung benötigt.Eine Sekundäranalyse der folgenden Variablen erfolgt auf existierenden Datenbeständen:Variablen! <br>
+Es handelt sich um synthetische Patientendaten bzw. frei verfügbare Bevölkerungsdaten. Aus diesem Grunde wird keine Einverständniserklärung benötigt.<br>
 Verarbeitungsschritte der Rohdaten und Datenanalyse: Transkription, Bereinigung, Anonymisierung. Die statistische Analyse erfolgt mit Python (Matplot.lib, pandas, numpy) und SQL in Google ColabBook <br>
 
 **Maßnahmen zur Qualitätssicherung**<br>

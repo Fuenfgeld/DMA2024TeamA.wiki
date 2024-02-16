@@ -31,7 +31,9 @@ SQL Datenbank
 
 ### Reproduzierbarkeit der Daten
 
-Versionen der Packages
+Die Reproduktion der Ergebnisse ist über die Verwendung der folgenden Pakete nachvollziehbar.
+
+Versionen der Packages:
 
 > !python --version
 >    

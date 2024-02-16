@@ -8,6 +8,7 @@ Projektlaufzeit (Beginn/Ende) | Projekt: 2024-01-08 bis 2024-02-18 <br> Datenerh
 Forschungsförderer und –programm bzw. Eigenfinanzierung | Graduate School Rhein-Neckar <br> Forschungsprogramm: Master BIDS
 Projektleiter ICON |  Team A
 Studienleiter (Principal Investigator), falls bekannt ORCID | Jan-Erik Weixler<br>Christiane Vieweg<br>Ute Mauer<br>Alissia Kuhl (0009-0002-1281-8603)
+Datenmanager | Jan-Erik Weixler<br>Christiane Vieweg<br>Ute Mauer<br>Alissia Kuhl
 Zuständige Ethikkommission,Votum | Medizinische Fakultät Mannheim, Forschungsgebäude, Haus 42 - Ebene 3 <br> Positives Votum der Ethikkommission 
 Relevante Policies (falls vorhanden) | Research Data Policy:Richtlinien für das Management von Forschungsdaten<br>Z.B. DIZ Geschäftsordnung/Nutzungsordnung
 Zu beachtende Vorgaben von Dritten, optional |  Das Projekt erfolgt ohne die Unterstützung Dritter
@@ -15,7 +16,9 @@ Geplantes Publikationsdatum / Zeitraum der Datenpublikation | 18.02.2024
 Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung) |  
 Datum der Erstellung/Änderung DMP, Version | 17-01-2024 Version 1.0 (Erstellung) <br> 24-01-2024 Version 1.1 (Integration in das Github Wiki)
 
+
 # Datenmanagement<br> 
+Zu den Verantwortlichkeiten der Datenmanager zählt die Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten.  
 
 ## Datenerhebung <br>
 Es handelt sich um bereits erhobene Daten aus Krankenhäusern und Arztpraxen in Massachusetts 
@@ -129,35 +132,7 @@ Im geplanten Projekt soll die Wahrscheinlichkeit an Covid-19 zu erkranken, retro
 Das Projekt beginnt am 2024-01-08 und läuft bis zum 2024-02-22. Die Datenerhebung für das eigenfinanzierte Projekt ist bereits abgeschlossen. Das Projekt findet unter der Supervision des Master BIDS Programms statt. 
 
 
-**Studienleiter**<br>
-| Studienleiter| Kontakt| ORCHID
-| -------- | -------- | -------- |
-| Jan-Erik Weixler|jan-erik.weixler@master-bids.de | 
-| Christiane Vieweg|christiane.vieweg@master-bids.de   | 
-| Ute Mauer|ute.mauer@master-bids.de   | 
-| Alissia Kuhl| alissia.kuhl@master-bids.de  | (0009-0002-1281-8603) |
 
-**Forscher**<br>
-
-| Forscher| Kontakt| 
-| -------- | -------- |
-| Jan-Erik Weixler|jan-erik.weixler@master-bids.de | 
-| Christiane Vieweg|christiane.vieweg@master-bids.de   | 
-| Ute Mauer|ute.mauer@master-bids.de   | 
-| Alissia Kuhl| alissia.kuhl@master-bids.de  |
-
-Zu den Aufgaben der Forschern zählt die Aufarbeitung und Auswertung der Daten. Die Forscher stehen im engen Austausch mit den Datenmanagern. 
-
-**Datenmanager**<br>
-
-| Datenmanager | Kontakt|
-| -------- | -------- |
-| Jan-Erik Weixler|jan-erik.weixler@master-bids.de | 
-| Christiane Vieweg|christiane.vieweg@master-bids.de   | 
-| Ute Mauer|ute.mauer@master-bids.de   | 
-| Alissia Kuhl| alissia.kuhl@master-bids.de  |
-
-Zu den Verantwortlichkeiten der Datenmanager zählt die Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten
 
 **Relevante Policies**<br>
 Bei der Nutzung und Verarbeitung von Daten ist immer auf Research Data Policy:

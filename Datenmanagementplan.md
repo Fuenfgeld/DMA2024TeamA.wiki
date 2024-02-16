@@ -6,7 +6,7 @@ Projektfrage | Wie hängt die Bevölkerungsdichte mit dem Covid-19-Verlauf zusam
 Projektbeschreibung mit Datensatzbeschreibung | Im geplanten Projekt soll die Wahrscheinlichkeit an Covid-19 zu erkranken, retrospektiv auf Basis von synthetischen Daten untersucht werden. Ein besonderes Augenmerk soll dabei auf den Wohnort der Patienten gelegt werden. Zu diesem Zweck werden wir auf die Bevölkerungszahlen der Counties von Massachusetts zurückgreifen, welche unter [World Population Review](https://worldpopulationreview.com/states/massachusetts/counties ) bereitgestellt wurden. Obwohl es sich um synthetische Daten handelt, werden wir die Daten so behandeln, wie auch mit sensitiven Patientendaten umgegangen wird. 
 Projektlaufzeit (Beginn/Ende) | Projekt: 2024-01-08 bis 2024-02-18 <br> Datenerhebung: bereits abgeschlossen
 Forschungsförderer und –programm bzw. Eigenfinanzierung | Graduate School Rhein-Neckar <br> Forschungsprogramm: Master BIDS
-Projektleiter ICON |  Team A
+Projektleiter ICON | Maximilian Fünfgeld
 Studienleiter (Principal Investigator), falls bekannt ORCID | Jan-Erik Weixler<br>Christiane Vieweg<br>Ute Mauer<br>Alissia Kuhl (0009-0002-1281-8603)
 Datenmanager | Jan-Erik Weixler<br>Christiane Vieweg<br>Ute Mauer<br>Alissia Kuhl
 Zuständige Ethikkommission,Votum | Medizinische Fakultät Mannheim, Forschungsgebäude, Haus 42 - Ebene 3 <br> Positives Votum der Ethikkommission 

@@ -14,35 +14,29 @@ Im geplanten Projekt soll die Wahrscheinlichkeit an Covid-19 zu erkranken, retro
 
 Es wurden Personenbezogene Daten wie: Name, Geburtstag, Geburtstag, Todestag, Ausweisnummer, Geburtsort, vollständige Adresse, ausstehende und bezahlte Kosten, Behandlungspläne, Symptome, Impfstatus, Arzneimitteleinnahme und Labor sowie einige Vitalwerte. 
 
+**Anonymisierung**
 
-**Gibt es eine Anonymisierung/ Pseudonymisierung/ Verschlüsselung der Daten?**
+Da es sich um synthetische Daten handelt, müssen die Daten nicht anonymisiert werden. Die Synthea Daten enthalten dennoch eine Patienten ID als Primärschlüssel. Um die Anonymisierung wie bei echten Daten sicherzustellen wird die Patiententabelle, welche den Primärschlüssel mit Namen und Adresse des Patienten verknüpft, getrennt von den anderen Daten aufbewahrt.
 
-
-**Wer hat Zugriffe?**
 
 ## Risiken
 
-**Mögliches Risiko:**
+Mögliche Risiken sind unter anderem Datenverlust und Datenmissbrauch. 
+So können zum Beispiel durch einen Angriff Daten verloren gehen und das Projekt verzögern oder sogar gefährden.
+Die Daten können auch für illegale Aktivitäten, wie Identitätsdiebstahl missbraucht werden.
+Es besteht somit ein allgemeines Risiko auf Datenverlust.
 
 
-**Datenverlust:**
 
 
-**Datenmissbrauch:**
+**Risikoanalyse**
+Die Risikoanalyse ist eine wichtiger Teil der Datenschutz‐Folgenabschätzung, da die Maßnahme von dem "Risiko-Level" abhängt, also von der Höhe des möglichen Schadens für diese Personen. 
+
+Laut Risikoanalyse der [Offizielle Webseite der BayLDA](https://www.lda.bayern.de/de/index.html) kann der Risikograd als normal eingestuft werden. 
 
 
-**Missbrauch durch Kombination mit Zusatzwissen von Dritten:**
+![image](https://github.com/Fuenfgeld/DMA2024TeamA/assets/156528651/aaf469bb-9f91-442a-b2bc-d3aee9f54f04)
 
-
-**anderes Risiko:**
-
-
-**Grad des Risikos laut Risikoanalyse**
-
-(siehe  https://www.lda.bayern.de/de/thema_dsfa.html)
 
 
 **Schutzmaßnahmen**
-
-
-**Welche Schutzmaßnahmen werden ergriffen um die Risiken zu neutralisieren?**

@@ -47,6 +47,9 @@ Death | Neu: Grundlage DEATHDATE |
 
 # 2. Transformation
 
+Die verschiedenen Daten werden in strukturierter oder unstrukturierter Form verwaltet bzw. zusammengeführt, damit über gezielte Abfragen Analysen erstellt werden, welche dann graphisch darstellbar sind. Abschließend wurde die Programmbibliothek Panda in Python erstellt. 
+
+
 
 # 3. Loading
 

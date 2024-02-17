@@ -18,6 +18,6 @@
 
     * [Sternschema](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema)
 
-### Archivierung
+### Archivierung und Reproduzierbarkeit
 
-* [Langzeitarchivierung ](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Langzeitachivierung-und-Reproduzierbarkeit)
+* [Langzeitarchivierung und Reproduzierbarkeit](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Langzeitachivierung-und-Reproduzierbarkeit)

@@ -4,7 +4,7 @@
 Willkommen zu unserem DMA2024TeamA wiki!
 
 Dieses Projekt wurde im Rahmen des [Berufsbegleitender Online-Master „Biomedizinische Informatik und Data Science“](https://www.master-bids.hs-mannheim.de/) erstellt. 
-Es zeigt die Datenaufbereitung, sowie die Datenverarbeitung und Analysen von synthetische Patienten Daten aus synthetischen Daten.
+Es zeigt die [Datenaufbereitung](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenmanagementplan#datenerhebung-), sowie die [Datenverarbeitung](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenmanagementplan#datenverarbeitung-inkl-speicherung-und-backup) und [Analysen](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Ergebnisse) von synthetische Patientendaten aus synthetischen Daten.
 
 Dieses Projekt befasst sich mit der Wahrscheinlichkeit an Covid-19 zu erkranken, dabei soll ein besonderes Augenmerk auf den Wohnort der Patienten gelegt werden.
 

@@ -40,3 +40,9 @@ Laut Risikoanalyse der [Offizielle Webseite der BayLDA](https://www.lda.bayern.d
 
 
 **Schutzmaßnahmen**
+
+Unterschiedliche datentabellen trennen 
+Krankenhaus mit patientennamen
+bei uns nur mit id
+
+zugriffssicherung DMP 

@@ -18,7 +18,7 @@
 
     * [Sternschema](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema)
 
-* [Ergebnisse] 
+* [Ergebnisse](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Ergebnisse)
 
 ### Archivierung und Reproduzierbarkeit
 

@@ -46,51 +46,37 @@ Als medizinische und damit persönlich sensiblen Daten, unterliegen die Daten st
 Damit entspricht der Datensatz den F**A**IR- Prinzipen in Bezug auf die Zugänglichkeit.  
 
 ## Datenverarbeitung (inkl. Speicherung und Backup)  
-Verarbeitungsschritte der Rohdaten und Datenanalyse: Transkription, Bereinigung, Anonymisierung. Die statistische Analyse erfolgt mit Python (Matplot.lib, pandas, numpy) und SQL in Google ColabBook <br>
- 
-Die Bearbeitung der Daten erfolgt nach Transformation in einer SQL Datenbank/ Data Warehouse um die Rohdaten nicht zu verändern. 
-Die Daten werden in Form einer Datenbank aufbewahrt und im GitHub Repository verfügbar gemacht.
+Zur Verarbeitung der Daten wurde die frei verfügbare Programmiersprache Pythoon verwendet. Die Verarbeitungsschritte sind in einem Google ColabBook implementiert worden, welchem ein [Jupyter Notebook](https://jupyter.org/) zugrunde liegt. Die statistische Analyse erfolgt ebenfalls mit Python. Eine Auflistung der verwendeten Bibliotheken findet sich im Abschnitt Datendokumentation und Metadaten. Die durchgeführten Skripte sind in diesem [GitHub Repository](https://github.com/Fuenfgeld/DMA2024TeamA) zu finden.   
 
-**Verarbeitungsschritte der Rohdaten und Datenanalyse**<br>
-Die synthetischen Daten werden aus [Synthea](https://github.com/synthetichealth/synthea) heruntergeladen und in einem shared Space gespeichert. Der Ordner ist nur für die Projektforscher einsehbar, da die Daten noch nicht anonymisiert sind. 
-Aus den Daten wird eine [SQL Datenbank](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/Skripte/1_Load%20source%20date%20in%20SQL%20DB.ipynb) erstellt. 
-Die Verarbeitung der Daten wird in einem [Data Warehouse](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/Skripte/2_Extract%20from%20source%20DB%20into%20DWH.ipynb) stattfinden um die Rohdaten nicht zu beschädigen und weiteren Usern Zugriff auf die Datenbank zu gewähren. 
-Auf Basis des Data Warehouse können [SQL-Abfragen](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/Skripte/3_Basic%20SQL%20request%20with%20Panda%20in%20DWH.ipynb) gestellt werden. 
-Auf Basis des [Sternschemas](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema) kann das [Factsheet](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/Skripte/4_create_factsheet.ipynb) erstellt werden. Das Factsheet beinhaltet zwar im gewissen Maße Redundanzen, die aber zugunsten der Rechengeschwindigkeit (Vermeidung von zu vielen Joins) in Kauf genommen wird. 
-
-
-Transkription: <br> 
-Bereinigung: <br> Die Daten werden im Hinblick auf Plausibilität bereinigt. Konkret bedeutet dies, dass Patienten, bei denen das Todesdatum vor dem ersten Auftreten des Coronavirus liegt, aus der Analyse ausgeschlossen werden (patients.deathdate). Ebenso werden Encounter, die nach dem Todesdatum des Patienten stattfanden, ebenfalls aus der Analyse ausgeschlossen (encounters).<br> 
-
-Anonymisierung: <br> Es handelt sich um synthetische Daten, die nicht anonymisiert werden müssen. Die Synthea Daten enthalten dennoch eine Patienten ID als Primärschlüssel. Um die Anonymisierung wie bei echten Daten sicherzustellen wird die Patiententabelle, welche den Primärschlüssel mit Namen und Adresse des Patienten verknüpft, getrennt von den anderen Daten aufbewahrt. <br>
-
-Auswertung: <br> Die statistische Analyse erfolgt mithilfe von Python und seinen Erweiterungsmodulen wie Matplot.lib, pandas, numpy und SQL-Anfragen im Google ColabBook
-
-Einzelne Bearbeitungsschritte werden über [GitHub](https://github.com/Fuenfgeld/DMA2024TeamA ) dokumentiert, kommentiert und gesichert. 
+**Verarbeitungsschritte der Rohdaten**<br>
+Die Rohdaten werden zunächst in einem shared Space gespeichert. Der Ordner ist nur für die Projektforscher einsehbar, da die Daten bereits anonymisiert vorliegen.  
+Aus allen vorhandenen Rohdaten wird eine [SQL Datenbank](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/Skripte/1_Load%20source%20date%20in%20SQL%20DB.ipynb) erstellt. Dort sind die Daten über die Schlüssel bereits in Bezug zueinander gesetzt.
+Die Verarbeitung der Daten wird in einem [Data Warehouse](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/Skripte/2_Extract%20from%20source%20DB%20into%20DWH.ipynb) stattfinden. Dabei werden nur die für die Forschungsfragen relevanten Datentabellen **extrahiert**. Das verkleinert die Datenbank. Das Datawarehouse ist eine Kopie der ursprünglichen Datenbank. Dadurch können die Daten jederzeit aktualisiert werden aber die Auswertung bezieht sich auf einen festen Datensatz. Zudem wird eine negativer Einfluss auf die Geschwindigkeit der Datenverarbeitung in der Ursprungstabelle umgangen, wenn die Analysen in dem Datawarehouse durchgeführt werden.  
+Auf Basis des Data Warehouse können [SQL-Abfragen](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/Skripte/3_Basic%20SQL%20request%20with%20Panda%20in%20DWH.ipynb) gestellt werden. Diese dienen dazu sich einen generellen Überblick über die vorliegenden Daten zu verschaffen. Daraus resultieren die endgültigen Abfragen und Kriterien zur Beantwortung der Forschungsfragen.   
+Damit die Daten auswertbar werden, ist eine **Transformation** notwendig. Nach der Transormaton werden die Daten auf Basis des [Sternschemas](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema) in das [Factsheet](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/Skripte/4_create_factsheet.ipynb) ge**laden**. Das Factsheet beinhaltet im gewissen Maße Redundanzen, die zugunsten der Rechengeschwindigkeit (Vermeidung von zu vielen Joins) in Kauf genommen werden. Die Details sind im [ETL-Prozess](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/ETL%E2%80%90Prozess) zu finden.  
 
 ![image (1)](https://github.com/Fuenfgeld/DMA2024TeamA/assets/156669315/9c816184-bad6-48bf-b2dd-b6eb0bc86fcb)  
 
-Speicherung und Backup werden während der Projektlaufzeit durch alle Studienleiter sichergestellt. Das Backup erfolgt kontinuierlich auf dem bereitgestellten Server und extern einmal wöchentlich.
+**Analyse und Darstellung**<br>
+Die Analyse erfolgt mithilfe von Python und seinen Erweiterungsmodulen wie Matplot.lib, pandas und numpy. Die Daten werden graphisch dargestellt und zudem statistisch ausgewertet. Zur Auswertung der Forschungsfragen werden Heatmaps und der Chi-Quadrat Test (nach Pearson) genutzt. Bei dem Ergebnis ist vor allem der p-Wert zu beachten. Bei einem p-Wert kleiner als 0,05 ist ein Zusammenhang zwischen den untersuchten Parametern gegeben.
 
 **Technische und organisatorische Schutzmaßnahmen der Daten**<br>
-Da es sich um synthetische Daten handelt, unterliegen sie keinem Datenschutz. Dennoch können die geschriebenen Skripte auch auf echte Daten mit gleicher Struktur angewandt werden. Dann müssen technische und organisatorische Datenschutzmechanismen wie Verschlüsselung, Passwortschutz und Firewall greifen. Für die Beschreibung des Rechtemanagements ist eine Beratung durch die IT Abteilung ratsam. 
+Speicherung und Backup werden während der Projektlaufzeit durch alle Studienleiter sichergestellt. Das Backup erfolgt kontinuierlich auf dem bereitgestellten Server und extern einmal wöchentlich.  
+Zur Einschätzung der geeigneten Schutzmaßnahmen wurde eine [Datenschutz-Folgeabschätzung](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenschutz%E2%80%90Folgenabsch%C3%A4tzung) erstellt. Dort sind technische und organisatorische Datenschutzmechanismen beschrieben. 
 
 **Langzeitarchivierung**<br>
-
 Wie in den Regeln zur guten wissenschaftlichen Praxis der deutschen Forschungsgesellschaft vorgesehen, werden die Forschungsdaten und der Code für deren Auswertung mindestens 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über [GitHub Repository](https://github.com/Fuenfgeld/DMA2024TeamA). Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für 10 Jahre verschlüsselt auf einer externen Festplatte abgelegt
 Die zu erwartende Gesamtgröße beträgt maximal 20 GB.<br>
 Zusätzlich werden alle Daten intern in einem shared Space mit Identitätskontrolle abgelegt.
 
-## Datendokumentation und Metadaten erstellen <br>
+## Datendokumentation und Metadaten <br>
 Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, der Transformationen sowie der Ergebnisse wird angefertigt und im [GitHub Repository](https://github.com/Fuenfgeld/DMA2024TeamA/wiki) gespeichert. 
 Eine gute [Metadatenorganisation](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenstruktur) sorgt für eine bessere Nachnutzbarkeit der Daten, da diese besser in den Kontext eingeordnet werden können (FAI**R**).  
 
-Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen _Thesauri xy_
-
 Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:
 
-**Auflistung aller generierten relevanten (Roh-) Datensätze**
-Die relevanten Dateien werden in einem [Sternschema](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema) übersichtlich dargestellt.
+**Auflistung aller relevanten (Roh-) Datensätze**
+Die relevanten Dateien werden in einem [Data dictinoary](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Data-Dictionary) und in einem [Sternschema](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema) übersichtlich dargestellt.
 
 **Auflistung aller relevanten Methoden und Programme**<br>
 * Google ColabBook 
@@ -104,8 +90,6 @@ Die relevanten Dateien werden in einem [Sternschema](https://github.com/Fuenfgel
 > Folium:  0.14.0  
 * SQL als Anfragesprache  
 
-**Auflistung der Ergebnisdateien**<br>
-- SQL Datenbank 
 
 ## Publikation, Verfügbarmachung der Daten <br>
 Die synthetischen Daten sind bereits öffentlich verfügbar unter [GitHub Synthea](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients)
@@ -120,16 +104,6 @@ Licensed under the Apache License, Version 2.0 <br>
 <img src="https://lh7-eu.googleusercontent.com/HdUwviQIuaLxSnlJC9D4OwaJqBMv8HpbcIoMCHkXrFecu0KGdwoIooPyxlgmYX6lrwfKhN4-d2HOTzyZ1z2IG5knD7_cu7goHTInHx4dp5c8F8DR14HQPg6wwudDAlguJeRanomDLuyZLWr-il1KbTI" />
 
 Lizenztyp: Creative Commons CC BY Lizenz.
-
-
-## Projekt
-**Projektbeschreibung mit Datensatzbeschreibung**<br>
-Im geplanten Projekt soll die Wahrscheinlichkeit an Covid-19 zu erkranken, retrospektiv auf Basis von synthetischen Daten untersucht werden. Ein besonderes Augenmerk soll dabei auf den Wohnort der Patienten gelegt werden. Zu diesem Zweck werden wir auf die Bevölkerungszahlen der Counties von Massachusetts zurückgreifen, welche unter [World Population Review](https://worldpopulationreview.com/states/massachusetts/counties) bereitgestellt wurden.
-
-**Projektlaufzeit**<br>
-Das Projekt beginnt am 2024-01-08 und läuft bis zum 2024-02-22. Die Datenerhebung für das eigenfinanzierte Projekt ist bereits abgeschlossen. Das Projekt findet unter der Supervision des Master BIDS Programms statt. 
-
-
 
 
 **Relevante Policies**<br>

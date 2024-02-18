@@ -39,10 +39,12 @@ Laut Risikoanalyse der [Offizielle Webseite der BayLDA](https://www.lda.bayern.d
 
 
 
+
 **Schutzmaßnahmen**
 
-Unterschiedliche datentabellen trennen 
-Krankenhaus mit patientennamen
-bei uns nur mit id
+Die Daten werden durch Pseudonymisierung geschützt behandelt. 
+Das heißt die Datentabellen, welche benutzt werden, enthalten nur die Patienten-ID. 
+Die Krankenhäuser können mittels der Patienten-ID den Namen der Patienten zuordnen.
 
-zugriffssicherung DMP 
+Das heißt bei den pseudonymen Daten besteht außerhalb der Zugriffsmöglichkeiten des Verantwortlichen grundsätzlich eine Zuordnungsmöglichkeit.
+Die [Zugriffssicherung](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenmanagementplan#datenspeicherung-und-datenzugriff) wurde des weiteren im Datenmanagementplan beschrieben.

@@ -16,7 +16,7 @@ Durch die Beantwortung der letzten Forschungsfrage soll ein serverity Score etab
 
 Mithilfe von Python und SQL Abfragen sollen die Forschungsfragen auf Basis der von [GitHub Synthea](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) bereitgestellten Daten analysiert werden. 
 Zu diesem Zweck werden die Daten extrahiert und in einer Datenbank abgelegt. 
-Im nächsten Schritt wird ein [Data Warehouse](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/2_Extract%20from%20source%20DB%20into%20DWH.ipynb) erstellt, auf das zugegriffen wird um ein Factsheet mit den Daten zu erstellen, die für weitergehende Analysen genutzt werden.
+Im nächsten Schritt wird ein [Data Warehouse](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/Skripte/2_Extract%20from%20source%20DB%20into%20DWH.ipynb) erstellt, auf das zugegriffen wird um ein Factsheet mit den Daten zu erstellen, die für weitergehende Analysen genutzt werden.
 Begleitend wird ein [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenmanagementplan) geführt.
 
 Das Team besteht aus [Jan-Erik Weixler](mailto:jan-erik.weixler@master-bids.de), [Christiane Vieweg](mailto:christiane.vieweg@master-bids.de), [Ute Mauer](mailto:ute.mauer@master-bids.de) und [Alissia Kuhl](mailto:alissia.kuhl@master-bids.de) und entwickelt unter der Anleitung von Maximilian Fünfgeld im Kurs Datenmanagement und Archivierung im Umfeld der Forschung im [Master BIDS Programm](https://www.master-bids.hs-mannheim.de/) der [Graduate School Rhein-Neckar](gsrn.de) in Zusammenarbeit mit der [Hochschule Mannheim](https://www.hs-mannheim.de/). 

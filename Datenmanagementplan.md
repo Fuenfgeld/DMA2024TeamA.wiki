@@ -17,7 +17,7 @@ Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Date
 Datum der Erstellung/Änderung DMP, Version | 17-01-2024 Version 1.0 (Erstellung) <br> 24-01-2024 Version 1.1 (Integration in das Github Wiki)
 
 
-# Datenmanagement<br> 
+## Datenmanagement<br> 
 Zu den Verantwortlichkeiten der Datenmanager zählt die Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten.  
 Das Projekt ist so aufgebaut, damit es den FAIR-Kriterien entspricht. Das Akronym FAIR steht für Findable (Auffindbar), Accessible (Zugänglich), Interoperable (Interoperabel) und Reusable (Wiederverwendbar). Weitere Informationen dazu finden sich bei der [GO FAIR-Initiative](https://www.go-fair.org/)
 

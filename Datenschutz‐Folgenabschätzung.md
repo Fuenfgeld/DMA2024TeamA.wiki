@@ -12,7 +12,7 @@ Im geplanten Projekt soll die Wahrscheinlichkeit an Covid-19 zu erkranken, retro
 
 ## Personenbezogene Daten
 
-Es wurden Personenbezogene Daten wie: Name, Geburtstag, Geburtstag, Todestag, Ausweisnummer, Geburtsort, vollständige Adresse, ausstehende und bezahlte Kosten, Behandlungspläne, Symptome, Impfstatus, Arzneimitteleinnahme und Labor sowie einige Vitalwerte. 
+Es wurden Personenbezogene Daten wie: Name, Geburtstag, Geburtstag, Todestag, Ausweisnummer, Geburtsort, vollständige Adresse, ausstehende und bezahlte Kosten, Behandlungspläne, Symptome, Impfstatus, Arzneimitteleinnahme und Labor sowie einige Vitalwerte verwendet. 
 
 **Anonymisierung**
 

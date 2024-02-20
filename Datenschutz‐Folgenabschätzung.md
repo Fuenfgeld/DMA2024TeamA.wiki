@@ -12,11 +12,11 @@ Im geplanten Projekt soll die Wahrscheinlichkeit an Covid-19 zu erkranken, retro
 
 ## Personenbezogene Daten
 
-Es wurden Personenbezogene Daten wie: Name, Geburtstag, Geburtstag, Todestag, Ausweisnummer, Geburtsort, vollständige Adresse, ausstehende und bezahlte Kosten, Behandlungspläne, Symptome, Impfstatus, Arzneimitteleinnahme und Labor sowie einige Vitalwerte verwendet. 
+Es wurden personenbezogene Daten wie: Name, Geburtstag, Geburtstag, Todestag, Ausweisnummer, Geburtsort, vollständige Adresse, ausstehende und bezahlte Kosten, Behandlungspläne, Symptome, Impfstatus, Arzneimitteleinnahme und Labor sowie einige Vitalwerte verwendet. 
 
 **Anonymisierung**
 
-Da es sich um synthetische Daten handelt, müssen die Daten nicht anonymisiert werden. Die Synthea Daten enthalten dennoch eine Patienten ID als Primärschlüssel. Um die Anonymisierung wie bei echten Daten sicherzustellen wird die Patiententabelle, welche den Primärschlüssel mit Namen und Adresse des Patienten verknüpft, getrennt von den anderen Daten aufbewahrt.
+Da es sich um synthetische Daten handelt, müssen die Daten nicht anonymisiert werden. Die Synthea Daten enthalten dennoch eine Patienten ID als Primärschlüssel. Um die Anonymisierung wie bei echten Daten sicherzustellen, wird die Patiententabelle, welche den Primärschlüssel mit Namen und Adresse des Patienten verknüpft, getrennt von den anderen Daten aufbewahrt.
 
 
 ## Risiken

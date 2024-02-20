@@ -1,4 +1,5 @@
-![Sternschema MAPCOV](https://github.com/Fuenfgeld/DMA2024TeamA/assets/156528651/d68dc5df-097f-430f-88c3-466c5db4b3a5)
+
+![Sternschema MAPCOV (2)](https://github.com/Fuenfgeld/DMA2024TeamA/assets/156528651/84405e8f-1523-4049-96d0-88816c3d1d9f)
 
 
 

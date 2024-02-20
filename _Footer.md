@@ -8,17 +8,13 @@ Zeitliche Gliederung des Projektverlaufs.
 
 ### [Data Dictionary](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Data-Dictionary)
 
-Filestruktur des **Map-C**ov-Projektes
-
-### [Datenstruktur](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenstruktur)
-
 Übersicht der Tabellen aus denen Daten verwendet wurden.
 
 ### [ER-Modell](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/ER%E2%80%90Modell)
 
 Darstellung des Verknüpfung der einzelnen Datentabellen.
 
-### [Sternschema](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema)
+### [Sternschema und Filestruktur des **Map-C**ov-Projektes](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema)
 
 Auswahl der verwendeten Daten für die Analysen
 

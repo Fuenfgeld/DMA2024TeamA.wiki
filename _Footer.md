@@ -1,26 +1,27 @@
-### [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenmanagementplan) 
+### [Home](https://github.com/Fuenfgeld/DMA2024TeamA/wiki)
 
-Organisation und Strukturierung der verwendeten Forschungsdaten über den gesamten Verlauf.
+### Grundlagenplanung
 
-### [Projektfortschritt](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Projektfortschritt)
+* [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenmanagementplan)
 
-Zeitliche Gliederung des Projektverlaufs.
+* [Projektfortschritt](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Projektfortschritt)
 
-### [Data Dictionary](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Data-Dictionary)
+* [Datenschutz‐Folgenabschätzung](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenschutz%E2%80%90Folgenabsch%C3%A4tzung)
 
-Übersicht der Tabellen aus denen Daten verwendet wurden.
+### Metadaten
 
-### [ER-Modell](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/ER%E2%80%90Modell)
+* [Data Dictionary](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Data-Dictionary)
 
-Darstellung des Verknüpfung der einzelnen Datentabellen.
+* [Datenstruktur](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenstruktur)
 
-### [Sternschema und Filestruktur des **Map-C**ov-Projektes](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema)
+* [ETL-Prozess](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/ETL%E2%80%90Prozess)
 
-Auswahl der verwendeten Daten für die Analysen
+    * [ER-Modell](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/ER%E2%80%90Modell)
 
+    * [Sternschema](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema)
 
+* [Ergebnisse](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Ergebnisse)
 
+### Archivierung und Reproduzierbarkeit
 
-
-
-
+* [Langzeitarchivierung und Reproduzierbarkeit](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Langzeitachivierung-und-Reproduzierbarkeit)

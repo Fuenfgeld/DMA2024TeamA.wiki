@@ -5,7 +5,7 @@ Wie in den Regeln zur guten wissenschaftlichen Praxis der deutschen Forschungsge
 Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für 10 Jahre verschlüsselt auf einer externen Festplatte abgelegt Die zu erwartende Gesamtgröße beträgt maximal 20 GB.
 Zusätzlich werden alle Daten intern in einem shared Space mit Identitätskontrolle abgelegt.
 
-Auflistung aller relevanten Methoden und Programme
+**Auflistung aller relevanten Methoden und Programme**
 
 Google ColabBook
 > Python mit seinen Erweiterungsmodulen (inkl. verwendeten Versionen)
@@ -24,8 +24,9 @@ Google ColabBook
 
 > Folium: 0.14.0
 
-SQL als Anfragesprache
-Auflistung der Ergebnisdateien welche aufbewahrt werden sollen:
+SQL als Anfragesprache <br>
+
+**Auflistung der Ergebnisdateien welche aufbewahrt werden sollen:**
 > SQL Datenbank
 
 > Rohdaten ([Zugriffssicherheit beachten](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenmanagementplan#datenspeicherung-und-datenzugriff))

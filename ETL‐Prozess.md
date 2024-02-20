@@ -4,7 +4,7 @@ Die synthetischen Daten wurden aus [Synthea](https://github.com/synthetichealth/
 
 # 2. Transformation
 
-Aus den Rohdaten wurden relevante Daten herausgezogen und auf Redundanzen überprüft. Anschließend wurde ein geeignetes Datenschema ausgewählt. Wir haben uns auf das [Sternschema](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema) entschieden, welches aus einer zentralen Fact-Tabelle und mehreren Dimensionstabellen besteht. 
+Aus den Rohdaten wurden relevante Daten herausgezogen und auf Redundanzen überprüft. Anschließend wurde ein geeignetes Datenschema ausgewählt. Wir haben ein [Sternschema](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema) erstellt, welches aus einer zentralen Fact-Tabelle und mehreren Dimensionstabellen besteht. 
 
 Wir haben uns für dieses Modell entschieden, da es sehr flexibel ist und somit leicht erweiterbar ist. Weitere Dimensionstabellen können als weitere Strahlen eingefügt werden. Des weiteren ist es leicht zu versehen und anzuwenden, daher ist es für unsere eher einfachen Abfragen sehr hilfreich. 
 

@@ -10,7 +10,8 @@ Wir haben uns für dieses Modell entschieden, da es sehr flexibel ist und somit 
 
 
 
-![Sternschema MAPCOV](https://github.com/Fuenfgeld/DMA2024TeamA/assets/156528651/d68dc5df-097f-430f-88c3-466c5db4b3a5)
+![Sternschema MAPCOV (2)](https://github.com/Fuenfgeld/DMA2024TeamA/assets/156528651/29cb5ed5-f94d-46ce-ab7d-af4863d6cab5)
+
 
 Die verschiedenen Daten werden in strukturierter oder unstrukturierter Form verwaltet bzw. zusammengeführt, damit über gezielte Abfragen Analysen erstellt werden, welche dann graphisch darstellbar sind. Abschließend wurde die Programmbibliothek Panda in Python erstellt.  
 Transkription: <br> 

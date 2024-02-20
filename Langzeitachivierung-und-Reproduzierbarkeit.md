@@ -25,9 +25,15 @@ Google ColabBook
 > Folium: 0.14.0
 
 SQL als Anfragesprache
-Auflistung der Ergebnisdateien
+Auflistung der Ergebnisdateien welche aufbewahrt werden sollen:
+> SQL Datenbank
 
-SQL Datenbank
+> Rohdaten ([Zugriffssicherheit beachten](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Datenmanagementplan#datenspeicherung-und-datenzugriff))
+
+> [Skripte](https://github.com/Fuenfgeld/DMA2024TeamA/tree/main/Skripte)
+
+> [Ergebnisse der Analysen](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Ergebnisse)
+
 
 ### Reproduzierbarkeit der Daten
 

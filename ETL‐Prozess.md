@@ -22,7 +22,7 @@ Zur Erstellung des SEVID-Score werden die Daten in weiteren Tabellen gefiltert:
 | inpatient | encounters_INFO | 'ENCOUNTERCLASS' ist gleich 'inpatient'. Zeitraum muss innerhalb der Covid Erkrankung liegen |
 | Death | patients_INFO | Patienten, die vor dem 01.01.2020 verstorben sind, werden ausgeschlossen. |  
 
-Jeder Teil des SEVID Score wird pro Patient gruppiert. Lediglich bei 'Death' ist dies nicht nötig, da es bereits in der Patienenliste vorliegt. Der Score berechnet sich aus der Summe aller Teile, wobei es lediglich eine Rolle spielt, ob ein Teil des Scores aufgetreten ist und nicht wie häufig. 
+Jeder Teil des SEVID Score wird pro Patient gruppiert. Lediglich bei 'Death' ist dies nicht nötig, da es bereits in der Patientenliste vorliegt. Der Score berechnet sich aus der Summe aller Teile, wobei es lediglich eine Rolle spielt, ob ein Teil des Scores aufgetreten ist und nicht wie häufig. 
 
 
 # 3. Ladeprozess

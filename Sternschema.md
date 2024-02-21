@@ -1,4 +1,4 @@
-
+Wir haben uns für ein Sternschema entschieden, da es sehr flexibel ist und somit leicht erweiterbar ist. Weitere Dimensionstabellen können als weitere Strahlen eingefügt werden. Des weiteren ist es leicht zu versehen und anzuwenden, daher ist es für unsere eher einfachen Abfragen sehr hilfreich.  
 ![Sternschema MAPCOV (2)](https://github.com/Fuenfgeld/DMA2024TeamA/assets/156528651/84405e8f-1523-4049-96d0-88816c3d1d9f)
 
 

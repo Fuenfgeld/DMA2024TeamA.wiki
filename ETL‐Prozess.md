@@ -8,6 +8,9 @@ Das Data Warehouse bietet einige Vorteile im Vergliech zur Quelldatenbank. Auswe
 # 2. Transformation
 
 Während der Transformation werden aus den Rohdaten die relevante Daten herausgezogen und auf Redundanzen überprüft. Weiterhin werden die Daten verarbeitet um die Forschungsfrage beantworten zu können. Das angestrebte Ergebnis ist durch ein erstelltes [Sternschema](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema) gegeben.  
+
+![Sternschema MAPCOV (2)](https://github.com/Fuenfgeld/DMA2024TeamA/assets/156528651/29cb5ed5-f94d-46ce-ab7d-af4863d6cab5)  
+
 Zunächst werden lediglich die Patienten gefiltert, die eine tatsächliche Covid-19 Infektionen vorliegen haben. Dazu wird in der Tabelle 'conditions_INFO' in der Spalte 'DESCRIPTION' nach 'Covid-19' gefiltert. Aus dem Start- und Enddatum dieser Einträge lässt sich zudem der Zeitraum der Covid Erkarnkung pro Patient definieren.  
 Zur Erstellung des SEVID-Score werden die Daten in weiteren Tabellen gefiltert:  
 
@@ -21,9 +24,6 @@ Zur Erstellung des SEVID-Score werden die Daten in weiteren Tabellen gefiltert:
 
 Jeder Teil des SEVID Score wird pro Patient gruppiert. Lediglich bei 'Death' ist dies nicht nötig, da es bereits in der Patienenliste vorliegt.
 
-
-
-![Sternschema MAPCOV (2)](https://github.com/Fuenfgeld/DMA2024TeamA/assets/156528651/29cb5ed5-f94d-46ce-ab7d-af4863d6cab5)
 
 
 Die verschiedenen Daten werden in strukturierter oder unstrukturierter Form verwaltet bzw. zusammengeführt, damit über gezielte Abfragen Analysen erstellt werden, welche dann graphisch darstellbar sind. Abschließend wurde die Programmbibliothek Panda in Python erstellt.  

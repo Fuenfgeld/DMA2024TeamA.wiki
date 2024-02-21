@@ -9,7 +9,8 @@ Das Data Warehouse bietet einige Vorteile im Vergliech zur Quelldatenbank. Auswe
 
 Während der Transformation werden aus den Rohdaten die relevante Daten herausgezogen und auf Redundanzen überprüft. Weiterhin werden die Daten verarbeitet um die Forschungsfrage beantworten zu können. Das angestrebte Ergebnis ist durch ein erstelltes [Sternschema](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Sternschema) gegeben.  
 Zunächst werden lediglich die Patienten gefiltert, die eine tatsächliche Covid-19 Infektionen vorliegen haben. Dazu wird in der Tabelle 'conditions_INFO' in der Spalte 'DESCRIPTION' nach 'Covid-19' gefiltert. Aus dem Start- und Enddatum dieser Einträge lässt sich zudem der Zeitraum der Covid Erkarnkung pro Patient definieren.  
-Zur Erstellung des SEVID-Score werden die Daten in weiteren Tabellen gefiltert:
+Zur Erstellung des SEVID-Score werden die Daten in weiteren Tabellen gefiltert:  
+
 Teil im SEVID-Score | Tabelle | Angewendete Filter
 -- | --
 Disorder | conditions_INFO | 'DESCRIPTION' enthält '(disorder)' aber nicht 'Covid'; Zeitraum muss innerhalb der Covid Erkrankung liegen

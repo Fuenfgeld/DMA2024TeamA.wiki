@@ -2,7 +2,7 @@ Zur Unterstützung der Datenverarbeitung wurde ein so genannter ETL-Prozess etab
 
 # 1. Extraktion
 
-Die Quelldaten liegen gesammelt in einer [SQL Datenbank](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/Skripte/1_Load%20source%20date%20in%20SQL%20DB.ipynb) vor. Für die Beantwortung der Forschungsfragen sind allerdings nicht alle Daten notwendig. Daher werden lediglich die relevanten Datensätze **extrahiert** und in ein [Data Warehouse](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/Skripte/2_Extract%20from%20source%20DB%20into%20DWH.ipynb) importiert.  
+Die Quelldaten liegen gesammelt in einer [SQL Datenbank](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/Skripte/1_Load%20source%20date%20in%20SQL%20DB.ipynb) vor. Für die Beantwortung der Forschungsfragen sind allerdings nicht alle Daten notwendig. Daher werden lediglich die relevanten Datensätze extrahiert und in ein [Data Warehouse](https://github.com/Fuenfgeld/DMA2024TeamA/blob/main/Skripte/2_Extract%20from%20source%20DB%20into%20DWH.ipynb) importiert.  
 Das Data Warehouse bietet einige Vorteile im Vergliech zur Quelldatenbank. Auswertungen sollten sich immer auf einen feststehenden Datensatz beziehen. Da davon auszugehen ist, dass sich die Daten der Quelldatenbank noch aktualisieren oder erweitern, löst das Data Warehouse dieses Problem. Es arbeitet lediglich mit einer kopie der Daten zu einem bestimmen Zeitpunkt. Ein weiterer Vorteil ist, dass die nachfolgenden Schritte des ETL-Prozess die Daten anpassen. So können sich z.B. Datenformate ändern. Dies würde zu Eingabefehlern in der Quelldatenbank führen. Zuletzt ist das Data Warehouse eine einfache Möglichkeit, um die Performance der Quelldatenbank nicht durch die Prozesse zur Auswertung zu beeinflußen.  
 
 # 2. Transformation
@@ -22,19 +22,13 @@ Zur Erstellung des SEVID-Score werden die Daten in weiteren Tabellen gefiltert:
 | inpatient | encounters_INFO | 'ENCOUNTERCLASS' ist gleich 'inpatient'. Zeitraum muss innerhalb der Covid Erkrankung liegen |
 | Death | patients_INFO | Patienten, die vor dem 01.01.2020 verstorben sind, werden ausgeschlossen. |  
 
-Jeder Teil des SEVID Score wird pro Patient gruppiert. Lediglich bei 'Death' ist dies nicht nötig, da es bereits in der Patienenliste vorliegt.
-
-
-
-Die verschiedenen Daten werden in strukturierter oder unstrukturierter Form verwaltet bzw. zusammengeführt, damit über gezielte Abfragen Analysen erstellt werden, welche dann graphisch darstellbar sind. Abschließend wurde die Programmbibliothek Panda in Python erstellt.  
-Transkription: <br> 
-Bereinigung: <br> Die Daten werden im Hinblick auf Plausibilität bereinigt. Konkret bedeutet dies, dass Patienten, bei denen das Todesdatum vor dem ersten Auftreten des Coronavirus liegt, aus der Analyse ausgeschlossen werden (patients.deathdate). Ebenso werden Encounter, die nach dem Todesdatum des Patienten stattfanden, ebenfalls aus der Analyse ausgeschlossen (encounters).<br> 
+Jeder Teil des SEVID Score wird pro Patient gruppiert. Lediglich bei 'Death' ist dies nicht nötig, da es bereits in der Patienenliste vorliegt. Der Score berechnet sich aus der Summe aller Teile, wobei es lediglich eine Rolle spielt, ob ein Teil des Scores aufgetreten ist und nicht wie häufig. 
 
 
 # 3. Ladeprozess
 
-Nach Auswahl der relevanten Daten wurden diese in das Data-Warehouse implementiert. 
-Gezielte Abfragen in der Data-Warehouse Datenbank für die Analyse der Forschungsfragen ermöglichen die Visualisierung der Ergebnisse.
+Die vorbereitetenden Datensätze werden in dem zentrale factsheet zusammengafesst. Dazu werden die relevanten Spalten der 'patients_INFO' Tabelle als Grundlage verwendet. Der SEVID Score wird an die Tabelle angefügt wobei die Patienten-ID als Schlüssel verwender wird. Zusätzlich werden die Daten aus 'county_info' über die Spalte 'COUNTY' zugeordnet und ebenfalls in das factsheet geladen.  
+Gezielte Abfragen im Data Warehouse für die Analyse der Forschungsfragen ermöglichen die Visualisierung der [Ergebnisse](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Ergebnisse).
 
 
 

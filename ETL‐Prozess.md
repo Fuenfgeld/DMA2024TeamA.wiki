@@ -13,7 +13,7 @@ Zur Erstellung des SEVID-Score werden die Daten in weiteren Tabellen gefiltert:
 
 | Teil im SEVID-Score | Tabelle | Angewendete Filter |
 | ---- | ---- | ---- |
-| Disorder | conditions_INFO | DESCRIPTION enthält (disorder) aber nicht Covid. Zeitraum muss innerhalb der Covid Erkrankung liegen |
+| Disorder | conditions_INFO | 'DESCRIPTION' enthält '(disorder)' aber nicht 'Covid'. Zeitraum muss innerhalb der Covid Erkrankung liegen |
 | Ventilation | conditions_INFO | Test1 |
 | Medications | conditions_INFO | Test2 |
 | inpatient | conditions_INFO | Test3 |

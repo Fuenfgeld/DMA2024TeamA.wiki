@@ -35,6 +35,9 @@ SQL als Anfragesprache <br>
 
 > [Ergebnisse der Analysen](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Ergebnisse)
 
+**Auflistung der Rohdaten welche aufbewahrt werden sollen:**
+
+> Für die Forschungsfrage relevante csv Dateien (Synthea, um die Skripte ausführen zu können).
 
 ### Reproduzierbarkeit der Daten
 

@@ -11,13 +11,13 @@ Während der Transformation werden aus den Rohdaten die relevante Daten herausge
 Zunächst werden lediglich die Patienten gefiltert, die eine tatsächliche Covid-19 Infektionen vorliegen haben. Dazu wird in der Tabelle 'conditions_INFO' in der Spalte 'DESCRIPTION' nach 'Covid-19' gefiltert. Aus dem Start- und Enddatum dieser Einträge lässt sich zudem der Zeitraum der Covid Erkarnkung pro Patient definieren.  
 Zur Erstellung des SEVID-Score werden die Daten in weiteren Tabellen gefiltert:  
 
-Teil im SEVID-Score | Tabelle | Angewendete Filter
--- | --
-Disorder | conditions_INFO | 'DESCRIPTION' enthält '(disorder)' aber nicht 'Covid'; Zeitraum muss innerhalb der Covid Erkrankung liegen
-Ventilation | conditions_INFO | Test1
-Medications | conditions_INFO | Test2
-inpatient | conditions_INFO | Test3
-Death | conditions_INFO | Test4
+Teil im SEVID-Score | Tabelle | Angewendete Filter  
+-- | --  
+Disorder | conditions_INFO | 'DESCRIPTION' enthält '(disorder)' aber nicht 'Covid'; Zeitraum muss innerhalb der Covid Erkrankung liegen  
+Ventilation | conditions_INFO | Test1  
+Medications | conditions_INFO | Test2  
+inpatient | conditions_INFO | Test3  
+Death | conditions_INFO | Test4  
 
 
 

@@ -17,7 +17,7 @@ Zur Erstellung des SEVID-Score werden die Daten in weiteren Tabellen gefiltert:
 | Ventilation | devices_INFO | 'DESCRIPTION' ist gleich 'Mechanical ventilator (physical object)'. Zeitraum muss innerhalb der Covid Erkrankung liegen |
 | Medications | medications_INFO | 'REASONDESCRIPTION' ist gleich 'Covid-19'. Zeitraum muss innerhalb der Covid Erkrankung liegen |
 | inpatient | encounters_INFO | 'ENCOUNTERCLASS' ist gleich 'inpatient'. Zeitraum muss innerhalb der Covid Erkrankung liegen |
-| Death | patients_INFO | Patienten, die vor dem 01.01.2020 verstorben sind, werden ausgeschlossen. | 
+| Death | patients_INFO | Patienten, die vor dem 01.01.2020 verstorben sind, werden ausgeschlossen. |  
 Jeder Teil des SEVID Score wird pro Patient gruppiert. Lediglich bei 'Death' ist dies nicht nötig, da es bereits in der Patienenliste vorliegt.
 
 

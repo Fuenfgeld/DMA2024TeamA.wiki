@@ -92,8 +92,10 @@ Die relevanten Dateien werden in einem [Data dictinoary](https://github.com/Fuen
 
 
 ## Publikation, Verfügbarmachung der Daten <br>
-Die synthetischen Daten sind bereits öffentlich verfügbar unter [GitHub Synthea](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients)
-Zusammengestellte Bevölkerungsdaten aus [World Population Review](https://worldpopulationreview.com/states/massachusetts/counties) werden im Repository zur Verfügung gestellt. Die erstellte Datenbank, auf welcher Analysen und Auswertungen durchgeführt wurden, wird ebenfalls im Repository abgelegt. Synthetische Daten sind künstlich und unterliegen deshalb keinen Datenschutzgesetzen. Die Verfügbarmachung und Bereitstellung der Daten erfolgt über das Repositorium von GitHub (**FA**I**R**)
+Die verwendeten Bevölkerungsdaten sind öffentlich verfügbar und wurden von [World Population Review](https://worldpopulationreview.com/states/massachusetts/counties) zur Verfügung gestellt.  
+Die erfassten Daten unterliegen dem Datenschutz, da es sich um sensible Daten handelt. Daher werden diese Daten nicht frei zur Verfügung gestellt. Lediglich die Skirpte, mit denen der ETL Prozess und die Analyse durchgeführt wurde, sind im Repository von GitHub frei verügbar. Dort ist ebenfalls eine Beschreibung zur [Reproduzierbarkeit](https://github.com/Fuenfgeld/DMA2024TeamA/wiki/Langzeitachivierung-und-Reproduzierbarkeit) vorhanden.  
+Zugriff auf die verwendeten Daten kann nur nach schriftlichem Antrag gewährt werden. In dem Antrag sollte das Anliegen und ggf. eine bestehende Forschungsfrage ausführlich beschrieben werden. Nach der Prüfung des Antrags druch die Projektleiter kann eine Freigabe erfolgen. Dazu wird der Ordner mit den Daten bei Google Drive mit dem Antragssteller geteilt.  
+In Publikationen werden die Daten lediglich in gesammelter Form veröffentlich, sodass keine Rückschlüsse auf einzelne Patienten möglich sein wird.
 
 
 ## Urheberrechte
